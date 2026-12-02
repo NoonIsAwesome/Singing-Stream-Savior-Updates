@@ -1,22 +1,25 @@
 {
     "schemaVersion":  1,
     "channel":  "stable",
-    "version":  "2.2.1.6",
+    "version":  "2.2.2.0",
     "minimumLauncherVersion":  "1.0.0.0",
-    "updatePriority":  "hotfix",
-    "publishedAt":  "2026-11-21T02:25:07.6125936+00:00",
-    "releaseNotesUrl":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.1.6",
+    "updatePriority":  "normal",
+    "publishedAt":  "2026-12-02T13:25:22.2632698+00:00",
+    "releaseNotesUrl":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.2.0",
     "releaseNotes":  {
                          "defaultLocale":  "en",
                          "localizations":  [
                                                {
                                                    "locale":  "en",
-                                                   "summary":  "Restore a backed-up streamer identity and get more detail when a Monitor device switch fails.",
+                                                   "summary":  "New OBS song-list themes and updated animated lyrics, plus improvements to Windows monitoring and Standard Player Mode.",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
-                                                                      "The S3S user Discord is open. Ask questions, report issues, request features, chat with other users and receive update news. https://discord.gg/3ST7NyCSrT",
-                                                                      "Audience requests: After reinstalling or moving to a new computer, users who backed up their streamer identity can select Restore Streamer Identity on the audience requests home screen.",
-                                                                      "Audio diagnostics: When a Monitor device switch fails, the manually exported diagnostic report records more detail about the cause."
+                                                                      "[Discord community](https://discord.gg/3ST7NyCSrT): Ask usage questions in the support channel and report issues in the bug reports channel.",
+                                                                      "Audio monitoring: Fixed an issue where some devices could fail to open or produce sound when switching between 44.1 and 48 kHz in Windows shared mode. If the new device fails to open, the app restores the previous monitor device.",
+                                                                      "Standard Player Mode: Hid the microphone and practice sections that are not yet enabled.",
+                                                                      "New OBS song-list themes: Rainy Window, Christmas Carol Garland, Christmas Snowglobe, Horizon Chronograph, Celestial Astrolabe, Coral Reef Sanctuary, Glasswing Conservatory, Silk Aurora, and Vinyl Halo.",
+                                                                      "OBS theme updates: Updated existing themes including Bubble Drift, Signal Line, and Simple Player, and improved upcoming-song displays. Quiet Ledger can rotate several upcoming songs within a single row.",
+                                                                      "Animated lyrics: Updated the styles and their previews. Supported styles let you choose whether lyrics appear as a whole line or word by word."
                                                                   ],
                                                    "emphasizedItems":  [
 
@@ -24,12 +27,15 @@
                                                },
                                                {
                                                    "locale":  "zh-TW",
-                                                   "summary":  "從備份還原主播身分，並在手動音訊診斷中查看監聽裝置切換失敗的詳細原因。",
+                                                   "summary":  "新增 OBS 歌單主題、更新動態歌詞，並改善 Windows 音訊監聽與一般播放器。",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
-                                                                      "開放 S3S 使用者 Discord 群組。提供發問、問題回報、功能許願、交流與更新通知。 https://discord.gg/3ST7NyCSrT",
-                                                                      "觀眾點歌：重灌或換電腦後，已備份主播身分的使用者，可以在觀眾點歌首頁選擇「還原主播身分」。",
-                                                                      "音訊診斷：監聽裝置切換失敗時，手動匯出的診斷報告會記錄更詳細的失敗原因。"
+                                                                      "[Discord 群組](https://discord.gg/3ST7NyCSrT)：有使用上的疑問，歡迎到「使用問答」詢問；遇到異常，也可以到「問題回報」發文。",
+                                                                      "音訊監聽：修正 Windows 共用模式下，部分裝置在 44.1／48 kHz 切換時可能開啟失敗或沒有聲音的問題。若新裝置開啟失敗，程式會恢復原本的監聽裝置。",
+                                                                      "一般播放器：隱藏尚未啟用的麥克風和練唱區塊。",
+                                                                      "OBS 歌單新主題：Rainy Window、Christmas Carol Garland、Christmas Snowglobe、Horizon Chronograph、Celestial Astrolabe、Coral Reef Sanctuary、Glasswing Conservatory、Silk Aurora（絹霧極光）和 Vinyl Halo。",
+                                                                      "OBS 主題更新：更新 Bubble Drift、Signal Line、Simple Player 等既有主題及待播顯示。Quiet Ledger 可在同一列依序顯示多首待播歌曲。",
+                                                                      "動態歌詞：更新樣式與預覽，支援的樣式可選擇整行／逐字顯示。"
                                                                   ],
                                                    "emphasizedItems":  [
 
@@ -37,12 +43,15 @@
                                                },
                                                {
                                                    "locale":  "zh-CN",
-                                                   "summary":  "从备份恢复主播身份，并在手动音频诊断中查看监听设备切换失败的详细原因。",
+                                                   "summary":  "新增 OBS 歌单主题、更新动态歌词，并改进 Windows 音频监听和普通播放器。",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
-                                                                      "开放 S3S 用户 Discord 群组。提供提问、问题反馈、功能建议、交流与更新通知。 https://discord.gg/3ST7NyCSrT",
-                                                                      "观众点歌：重装系统或更换电脑后，已备份主播身份的用户可以在观众点歌首页选择「恢复主播身份」。",
-                                                                      "音频诊断：监听设备切换失败时，手动导出的诊断报告会记录更详细的失败原因。"
+                                                                      "[Discord 群组](https://discord.gg/3ST7NyCSrT)：使用问题欢迎到「使用问答」咨询，遇到异常可以到「问题回报」发帖。",
+                                                                      "音频监听：修复 Windows 共享模式下，部分设备在 44.1／48 kHz 之间切换时可能打开失败或没有声音的问题。如果新设备打开失败，程序会恢复原来的监听设备。",
+                                                                      "普通播放器：隐藏尚未启用的麦克风和练唱区域。",
+                                                                      "OBS 歌单新主题：Rainy Window、Christmas Carol Garland、Christmas Snowglobe、Horizon Chronograph、Celestial Astrolabe、Coral Reef Sanctuary、Glasswing Conservatory、Silk Aurora（绢雾极光）和 Vinyl Halo。",
+                                                                      "OBS 主题更新：更新 Bubble Drift、Signal Line、Simple Player 等现有主题及待播显示。Quiet Ledger 可在同一行依次显示多首待播歌曲。",
+                                                                      "动态歌词：更新样式和预览，支持的样式可选择整句或逐词显示。"
                                                                   ],
                                                    "emphasizedItems":  [
 
@@ -50,12 +59,15 @@
                                                },
                                                {
                                                    "locale":  "ja",
-                                                   "summary":  "配信者 ID をバックアップから復元でき、モニターデバイスの切り替え失敗の詳細を確認できます。",
+                                                   "summary":  "OBS の曲リストテーマと動く歌詞を更新し、Windows の音声モニターと標準プレーヤーを改善しました。",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
-                                                                      "S3S ユーザー Discord を開設。質問、不具合報告、機能リクエスト、交流、更新情報の確認に利用できます。 https://discord.gg/3ST7NyCSrT",
-                                                                      "視聴者リクエスト：再インストールや PC の買い替え後、配信者 ID をバックアップした方は、視聴者リクエストのホーム画面で「配信者 ID を復元」を選べます。",
-                                                                      "音声診断：モニターデバイスの切り替えに失敗した場合、手動で出力する診断レポートに、より詳しい原因が記録されます。"
+                                                                      "[Discord コミュニティ](https://discord.gg/3ST7NyCSrT)：使い方の質問は質問チャンネルへ、不具合は報告チャンネルへお寄せください。",
+                                                                      "音声モニター：Windows の共有モードで 44.1 kHz と 48 kHz を切り替える際に、一部のデバイスが開けない、または音が出ない問題を修正しました。新しいデバイスを開けない場合は、元のモニターデバイスに戻ります。",
+                                                                      "標準プレーヤー：まだ有効になっていないマイクと練習のエリアを非表示にしました。",
+                                                                      "OBS の新しい曲リストテーマ：Rainy Window、Christmas Carol Garland、Christmas Snowglobe、Horizon Chronograph、Celestial Astrolabe、Coral Reef Sanctuary、Glasswing Conservatory、Silk Aurora、Vinyl Halo。",
+                                                                      "OBS テーマの更新：Bubble Drift、Signal Line、Simple Player などの既存テーマと待機曲の表示を更新しました。Quiet Ledger では複数の待機曲を同じ行に順番に表示できます。",
+                                                                      "動く歌詞：スタイルとプレビューを更新しました。対応スタイルでは、行全体を表示するか、語ごとに表示するかを選べます。"
                                                                   ],
                                                    "emphasizedItems":  [
 
@@ -63,12 +75,15 @@
                                                },
                                                {
                                                    "locale":  "ko",
-                                                   "summary":  "백업한 스트리머 신원을 복원하고 모니터 장치 전환 실패의 자세한 원인을 확인할 수 있습니다.",
+                                                   "summary":  "OBS 곡 목록 테마와 움직이는 가사를 업데이트하고, Windows 오디오 모니터링과 일반 플레이어를 개선했습니다.",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
-                                                                      "S3S 사용자 Discord를 개설했습니다. 질문, 문제 제보, 기능 요청, 사용자 교류와 업데이트 소식을 확인할 수 있습니다. https://discord.gg/3ST7NyCSrT",
-                                                                      "시청자 신청곡: 재설치하거나 새 PC로 옮긴 뒤, 스트리머 신원을 백업한 사용자는 시청자 신청곡 홈 화면에서 ‘스트리머 신원 복원’을 선택할 수 있습니다.",
-                                                                      "오디오 진단: 모니터 장치 전환이 실패하면 수동으로 내보낸 진단 보고서에 더 자세한 실패 원인이 기록됩니다."
+                                                                      "[Discord 커뮤니티](https://discord.gg/3ST7NyCSrT): 사용 방법은 질문 채널에, 이상 동작은 문제 신고 채널에 남겨 주세요.",
+                                                                      "오디오 모니터링: Windows 공유 모드에서 44.1 kHz와 48 kHz를 전환할 때 일부 장치가 열리지 않거나 소리가 나오지 않는 문제를 수정했습니다. 새 장치를 열지 못하면 이전 모니터링 장치로 돌아갑니다.",
+                                                                      "일반 플레이어: 아직 활성화되지 않은 마이크와 노래 연습 영역을 숨겼습니다.",
+                                                                      "새 OBS 곡 목록 테마: Rainy Window, Christmas Carol Garland, Christmas Snowglobe, Horizon Chronograph, Celestial Astrolabe, Coral Reef Sanctuary, Glasswing Conservatory, Silk Aurora, Vinyl Halo.",
+                                                                      "OBS 테마 업데이트: Bubble Drift, Signal Line, Simple Player 등 기존 테마와 대기곡 표시를 업데이트했습니다. Quiet Ledger에서는 여러 대기곡을 한 줄에 순서대로 표시할 수 있습니다.",
+                                                                      "움직이는 가사: 스타일과 미리보기를 업데이트했습니다. 지원하는 스타일에서는 한 줄 전체 또는 단어 단위로 표시할 수 있습니다."
                                                                   ],
                                                    "emphasizedItems":  [
 
@@ -78,32 +93,32 @@
                      },
     "launcher":  {
                      "version":  "1.3.0.1",
-                     "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.1.6/Singing-Stream-Savior-Launcher.exe",
-                     "sha256":  "aa853b1a0216ba4142d18822ea12daaf14dd0982171bd4c635af92f6dbcafb1c",
-                     "size":  2435072
+                     "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.0/Singing-Stream-Savior-Launcher.exe",
+                     "sha256":  "7267111c628d8781544d7ff68d8b90f790f0ee8af59ba94882971436ea9dd4d2",
+                     "size":  2452992
                  },
     "files":  [
                   {
                       "component":  "application",
                       "path":  "Singing Stream Savior/Singing Stream Savior.exe",
-                      "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.1.6/Singing-Stream-Savior.exe",
-                      "sha256":  "238cbf24ea0555a0d32123c6a1619edf8f6f43de0e06d4f5975bf89f458536fe",
-                      "size":  66848256
+                      "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.0/Singing-Stream-Savior.exe",
+                      "sha256":  "3349670e9592d95ecfc4edb6c94de3831fc3bf4889ee6089ce2c9117e5bb6e8f",
+                      "size":  62822912
                   }
               ],
     "runtimePack":  {
                         "version":  "1.0.0.22",
-                        "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.1.6/Singing-Stream-Savior-Runtime.s3spack",
-                        "sha256":  "9f80eb7f6ba14b676240ce267ac63f1dfb19f380e40dde9160dbf36eee513094",
-                        "size":  112392247
+                        "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.0/Singing-Stream-Savior-Runtime.s3spack",
+                        "sha256":  "ee3463eda0b30147570b548f824f6bfaf116473de9e0967e435575e9ded32bcc",
+                        "size":  114040201
                     },
     "packagesV2":  [
                        {
                            "id":  "application-runtime",
                            "version":  "1.0.0.22",
-                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.1.6/Singing-Stream-Savior-Application-Runtime.s3spack",
-                           "sha256":  "6c9b0dc88d5b467fa15cb95e3725eeab8013da17d9cf72521d34ebf837eb67b4",
-                           "size":  113578888,
+                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.0/Singing-Stream-Savior-Application-Runtime.s3spack",
+                           "sha256":  "f5525ba23621f596fff6301d2b923459cd0bb84bd53d851e6c45f7e4153930a7",
+                           "size":  115226179,
                            "requiredForStartup":  false,
                            "capability":  "application-runtime",
                            "files":  [
@@ -459,138 +474,183 @@
                                          },
                                          {
                                              "path":  "Themes/builtin-bubble-drift.s3stheme",
-                                             "size":  547651,
-                                             "sha256":  "b2e90c2d0ed7cb37ecdcda485b18b5892efe1b469d9752b634fa3c8000fd5690"
+                                             "size":  398770,
+                                             "sha256":  "a7137f08063b60f5b076e12f3b3df13a15a032c35a091422314f9945512012f4"
                                          },
                                          {
                                              "path":  "Themes/builtin-cassette-now.s3stheme",
-                                             "size":  1282346,
-                                             "sha256":  "42c38dcaf77d07ecf2ab75c112134a0f2a198fc9bb05727e3172b0c652afbb5c"
+                                             "size":  1283536,
+                                             "sha256":  "3e8a923338df2ff594d35eee695c1364a7ca5d55cd1bff9daf6d0aef1bd990a0"
+                                         },
+                                         {
+                                             "path":  "Themes/builtin-celestial-astrolabe.s3stheme",
+                                             "size":  41460,
+                                             "sha256":  "d670e7ff04a537acba638562a46be3fe74d4c25c35296c6f3a19ed2058f2a1e4"
+                                         },
+                                         {
+                                             "path":  "Themes/builtin-christmas-carol-garland.s3stheme",
+                                             "size":  392687,
+                                             "sha256":  "647a03c95524221ad847504871644609a0d69420493e6712bd8f72afa8e73e41"
+                                         },
+                                         {
+                                             "path":  "Themes/builtin-christmas-snowglobe.s3stheme",
+                                             "size":  372822,
+                                             "sha256":  "ae29eebf9e116672ba7fdea19c7b0c45d738c0457c2e46915a5c285428282903"
+                                         },
+                                         {
+                                             "path":  "Themes/builtin-coral-reef-sanctuary.s3stheme",
+                                             "size":  39947,
+                                             "sha256":  "be14f99551ec21961d35d7e3e5eaa240aa928ecff188018e5a73ba30aca5156f"
                                          },
                                          {
                                              "path":  "Themes/builtin-corner-duet.s3stheme",
-                                             "size":  5205,
-                                             "sha256":  "ebe0828b33a8d8a65c1f6d02cc61532eea374278182162ddc85e2f859eeba815"
+                                             "size":  7028,
+                                             "sha256":  "4afb5461d5be90bd450efab23dfbc98f0eb3f570cf5808c1e550f2e5b6252755"
                                          },
                                          {
                                              "path":  "Themes/builtin-cue-line.s3stheme",
-                                             "size":  28736,
-                                             "sha256":  "93627e8938edd8867880e09115c5988630baad21f25068db70d48b542dcd76d6"
+                                             "size":  29699,
+                                             "sha256":  "a0f3e3bdaca6c092084e5dea8c6e4652e74355ec705fcdee063942d67ac32a2c"
+                                         },
+                                         {
+                                             "path":  "Themes/builtin-glasswing-conservatory.s3stheme",
+                                             "size":  47470,
+                                             "sha256":  "c333a6cab36c6840bf5fe037aaf051702ff08563a00fa7510071105e1829cc5f"
+                                         },
+                                         {
+                                             "path":  "Themes/builtin-horizon-chronograph.s3stheme",
+                                             "size":  31181,
+                                             "sha256":  "0360020480606e7f8449593a9e271668d0a4fcdf36e4de70525faed9336c2d7d"
                                          },
                                          {
                                              "path":  "Themes/builtin-margin-set.s3stheme",
-                                             "size":  11370,
-                                             "sha256":  "03721e22833a40c32ddb06c423ddaa064139aca57614a67123f3f856ab8d45f8"
+                                             "size":  12336,
+                                             "sha256":  "6e1ae526f4fac38cb669354ce79d6a603242bd5c2649094b346170acc4ba744b"
                                          },
                                          {
                                              "path":  "Themes/builtin-mono-capsules.s3stheme",
-                                             "size":  9118,
-                                             "sha256":  "9809a4596270d6f9cb92f321fd10502c142acb3d9f7a92b0d5d5e0ab5e0410dc"
+                                             "size":  10990,
+                                             "sha256":  "aab797075edeacc1dd9231d0d7ec2aa73f262a1dd35835c5e60a14982dcf1adc"
                                          },
                                          {
                                              "path":  "Themes/builtin-oblique-plate.s3stheme",
-                                             "size":  28114,
-                                             "sha256":  "84db20ceea7decc15a190d79540b3dc817698de0618cbea3aad187edc7591e54"
+                                             "size":  29122,
+                                             "sha256":  "f74cb739d29b5aaa5c382216aab8e7642b95e68ea1b046cce7b72a3465eaaeaa"
                                          },
                                          {
                                              "path":  "Themes/builtin-oblique-stream.s3stheme",
-                                             "size":  14044,
-                                             "sha256":  "afc87593212f120f41cda5e32ea44d3f01689c3465fcd531cf5b28182dd35164"
+                                             "size":  15631,
+                                             "sha256":  "2c8a192f0041f8241b189fb9fd2ddb7cef73489476eec65302f9eca4d000108f"
                                          },
                                          {
                                              "path":  "Themes/builtin-pressed-garden.s3stheme",
-                                             "size":  3112467,
-                                             "sha256":  "2acab78b790ec982d4453bd7c224f9f67381046f0e55ff7fa0a6035e82a63e90"
+                                             "size":  3113958,
+                                             "sha256":  "cf7552c9d48cd10fb1d0f71704b7005c3abaced6ce7e621b0799d66cb50ad179"
                                          },
                                          {
                                              "path":  "Themes/builtin-quiet-ledger.s3stheme",
-                                             "size":  21750,
-                                             "sha256":  "3a4e46285581a1905cc01d565843f88877d9060fb296aa8474625bedc81b0d60"
+                                             "size":  22984,
+                                             "sha256":  "2c5fae925070ee97b83d3b7810fcb04bd5cdea0a4dabaf26e57cb0675d6b4c3e"
                                          },
                                          {
                                              "path":  "Themes/builtin-quiet-verse.s3stheme",
-                                             "size":  5718,
-                                             "sha256":  "3003062723c20ecc80e042529fec4e7baad0e65e7402c8e599135ee194122595"
+                                             "size":  7557,
+                                             "sha256":  "5adf547ab484da43c447987cc4acbcb442753dcf5af9c6d9391c8ae91e19a0d4"
+                                         },
+                                         {
+                                             "path":  "Themes/builtin-rainy-window.s3stheme",
+                                             "size":  214440,
+                                             "sha256":  "737a4cf2ec7c9fc4a5fb8be35b0cb5c4a82f95c6f8b4a0cb68dbfd1219bd1a6c"
                                          },
                                          {
                                              "path":  "Themes/builtin-side-notes.s3stheme",
-                                             "size":  6173,
-                                             "sha256":  "5b9fb598ba903a1c8d99fcbe671e30053c67d96354d0167122107adf5e77bdc0"
+                                             "size":  8048,
+                                             "sha256":  "3cb9a11e1040555abdd1544829dd3a225b05200970249d79e4d2d06d9dedd2cb"
                                          },
                                          {
                                              "path":  "Themes/builtin-signal-line.s3stheme",
-                                             "size":  11565,
-                                             "sha256":  "9cbc5bd468851b42b91eaba1f5728a72098b6bfcdd51470fc0364498a9a5e621"
+                                             "size":  34278,
+                                             "sha256":  "0f919b842ab8b29a55fd255649bbd255bd4ac303c6aed95b079bf899e2d50735"
                                          },
                                          {
                                              "path":  "Themes/builtin-signal-tide.s3stheme",
-                                             "size":  19470,
-                                             "sha256":  "9828db4e76c6ace36ce37f8acac2c62a75bb0bb79d287dbd903d7a0b7387173c"
+                                             "size":  20450,
+                                             "sha256":  "1789165a14c7928358fa37699e3cee9f218b2b3677ab568b019440490f646825"
                                          },
                                          {
                                              "path":  "Themes/builtin-signal-veil.s3stheme",
-                                             "size":  20835,
-                                             "sha256":  "d6934ca9a63f08a60d43e7e019285117c40a9a0102b13aaed5f854b4a29b3b96"
+                                             "size":  21811,
+                                             "sha256":  "96036264b719dfd1ad4f19c7bf4eef765e2943b2d4c7363e8212a511e6998fc6"
+                                         },
+                                         {
+                                             "path":  "Themes/builtin-silk-aurora.s3stheme",
+                                             "size":  25325,
+                                             "sha256":  "c1d6e07bef954c3896cede358be0bad6c3585cd8668bd8743a9315b1839aa307"
                                          },
                                          {
                                              "path":  "Themes/builtin-simple-player.s3stheme",
-                                             "size":  22795,
-                                             "sha256":  "ab69d6e2fd3f7f51a94bb03e37372bf5e5671282cd9d9c1c92d1171a84c8c9ee"
+                                             "size":  29618,
+                                             "sha256":  "c7d599eea5a13415e6abafbd65e00baac2b76e02f5edfb0d61115e42c51bae6f"
                                          },
                                          {
                                              "path":  "Themes/builtin-stage-caption.s3stheme",
-                                             "size":  11411,
-                                             "sha256":  "82d17150b3dc93d669024f279ce274679cf9facd4597c242bec85d2dd5097872"
+                                             "size":  12153,
+                                             "sha256":  "bfcdcb69169c23aa31173980e6383ac1ced709e0a5c14c20b1b1731023238396"
+                                         },
+                                         {
+                                             "path":  "Themes/builtin-turntable-halo.s3stheme",
+                                             "size":  555263,
+                                             "sha256":  "276fac8d96023fbe8672c5d4977c242e0ca6593d8f937cb777efce4b4acf1ede"
                                          },
                                          {
                                              "path":  "Themes/builtin-vertical-notes.s3stheme",
-                                             "size":  12405,
-                                             "sha256":  "4dc218beb6e45edf17a6088dd89bbf0a35d124255ca4b190a0f1f64222de74ae"
+                                             "size":  37670,
+                                             "sha256":  "b07bbca1427d1909c5f1efeeed6fd74bc6a1d6325034624340aeeeb4c79192d5"
                                          },
                                          {
                                              "path":  "Themes/builtin-white-orbit.s3stheme",
-                                             "size":  30203,
-                                             "sha256":  "7be13137e6635ce18f93e583b32588a72bfa8208c3328cdc5b120970459eedcf"
+                                             "size":  30628,
+                                             "sha256":  "1df03dade175425f3667217804597ccb5977c8e501e2bbf18da0ccca09ef31d2"
                                          },
                                          {
                                              "path":  "Themes/Card.s3stheme",
-                                             "size":  33542,
-                                             "sha256":  "1e240cb9e677cbc43ba6d24517fb7b9bb4366b595e419848982f11f80c25785a"
+                                             "size":  34139,
+                                             "sha256":  "74244e8b10b03f3bf8d7b138f084d7825d785956b1807b1c35688c3b69e6d074"
                                          },
                                          {
                                              "path":  "Themes/CD.s3stheme",
-                                             "size":  50787,
-                                             "sha256":  "deca6d73f2dd4a9de52998de744bf52c0e0a6e5b77985585dd0110a8433f2ffc"
+                                             "size":  51361,
+                                             "sha256":  "ebfbeecbd129dd836aa732f2dca76450932bb3af8959d50bf5ca2faa3328ac58"
                                          },
                                          {
                                              "path":  "Themes/TransparentBlack.s3stheme",
-                                             "size":  8166,
-                                             "sha256":  "09a2ef2bf7dedac26519691e891872a2e4322a13e1847a9e56e4e88ed8e9a4d2"
+                                             "size":  9871,
+                                             "sha256":  "16586c7469c9bba698a5cbc84507c1689fdcabf942f2f935004f86c3e0022f1d"
                                          },
                                          {
                                              "path":  "Themes/TransparentBlackV2.s3stheme",
-                                             "size":  8391,
-                                             "sha256":  "77de46b821c779997d913c5ed10d88b74fff0d1227a4e455009b0d1b22d83c99"
+                                             "size":  8890,
+                                             "sha256":  "5a0922de32831b898051c002f9b4f79b0ae72e487b248ad573a527a6510a6557"
                                          },
                                          {
                                              "path":  "Themes/TransparentWhite.s3stheme",
-                                             "size":  7750,
-                                             "sha256":  "fb0ad1fc3160929c70cbef1951087f237470a0a14ed8169f94ae5067f5dfdadf"
+                                             "size":  9446,
+                                             "sha256":  "844b6d34b8be0d2a791f4655a3eca0d5784c4fa41461eb3e704faaae9795c7fb"
                                          },
                                          {
                                              "path":  "Themes/TransparentWhiteV2.s3stheme",
-                                             "size":  7972,
-                                             "sha256":  "d4e793778999b803fecd2ba3c9b5deb5ec3c2dd8213be32fdf5090ebf3047c0f"
+                                             "size":  8468,
+                                             "sha256":  "17e264bc914ec16db7a0f789a46f558661184b79744b8bd83abb0bf01c3e343a"
                                          },
                                          {
                                              "path":  "ObsConnector/installer/S3SObsConnectorInstaller.exe",
-                                             "size":  406528,
-                                             "sha256":  "d5faee68699a5ebc17307c53d7d79bfff98e24fd6cf5473421e274b41e54e0f0"
+                                             "size":  406016,
+                                             "sha256":  "1a27b6c7a0a22aa9b6153d00e127897f263ec04f3f77ac7a73388e8a18f90bfa"
                                          },
                                          {
                                              "path":  "ObsConnector/plugin/s3s-obs-audio/bin/64bit/s3s-obs-audio.dll",
                                              "size":  48128,
-                                             "sha256":  "8242af87aebe5df76aa8f1d45aac6b8dceb609e618b20b4520014a6d79b2669b"
+                                             "sha256":  "05cc4576bad2f0f26bf66b6de943d87076bd6dee8bfb6b814849e7449b5203ed"
                                          },
                                          {
                                              "path":  "ObsConnector/plugin/s3s-obs-audio/data/locale/en-US.ini",
@@ -620,7 +680,7 @@
                                          {
                                              "path":  "ObsConnector/plugin/s3s-obs-audio/manifest.sha256",
                                              "size":  631,
-                                             "sha256":  "6cf9edfeef78350604fb83f0adc3a658c87d271ea4b3979c6ba751c795097d87"
+                                             "sha256":  "63b03a676b434c95452929377b827a4636713cd1ed9c8fa23955aaf1c538ee5c"
                                          },
                                          {
                                              "path":  "Licenses/Apache-2.0.txt",
@@ -634,8 +694,8 @@
                                          },
                                          {
                                              "path":  "Licenses/ASIO-Helper-Source.zip",
-                                             "size":  66937,
-                                             "sha256":  "047660d8dadc3d47645139c4fd236b9098bbf0d273803a4d773b375df2dcb699"
+                                             "size":  66938,
+                                             "sha256":  "8440d115f5fedfd3ab450b22705530738222495b30cd9f548338bc6c616e3c13"
                                          },
                                          {
                                              "path":  "Licenses/Bodoni-Moda-OFL-1.1.txt",
@@ -715,7 +775,7 @@
                                          {
                                              "path":  "Licenses/GPL-Corresponding-Source.json",
                                              "size":  2158,
-                                             "sha256":  "9be25ff3bc8933468b744249729095f29ce1a508ce718408a18493adf2fab093"
+                                             "sha256":  "2d9ded46a9fe60c691ff30525cc46fb7800b7645362d6362a02f2aee869be4be"
                                          },
                                          {
                                              "path":  "Licenses/HP-DirectML-1.15.4-CODE-MIT.txt",
@@ -839,8 +899,8 @@
                                          },
                                          {
                                              "path":  "Licenses/OBS-Audio-Connector-Source.zip",
-                                             "size":  352960,
-                                             "sha256":  "eb47cbbf80f2a75453ec1a3385ef75e747aa43fc3b445082c94fd773fb93211e"
+                                             "size":  352958,
+                                             "sha256":  "1c8e8ef72132ace80cd7334d58764f0d6ba9d19ec7cdeb14c5f7a471871670ac"
                                          },
                                          {
                                              "path":  "Licenses/ONNX-Runtime-MIT.txt",
@@ -1090,30 +1150,30 @@
                                          {
                                              "path":  "S3SAsioBridge.exe",
                                              "size":  98816,
-                                             "sha256":  "dafb663ca2515bd70979392c267882ae11da1edde731b3af5b45f4fdc06cdd75"
+                                             "sha256":  "3c3dd534975a6e7865d23ef9f069f934cf061ea8c7e5a26f9d25b7bd7e9e660d"
                                          },
                                          {
                                              "path":  "S3SAsioProbe.exe",
                                              "size":  48128,
-                                             "sha256":  "54b16f95efd694face1c8c5cf62b1273f29101d548d68b54d54560a67fc85cfe"
+                                             "sha256":  "c2a3974e43c93a6a78b60cbd24fc1c98ca5426362abf177c8596621a7821dcf0"
                                          },
                                          {
                                              "path":  "S3SAudioDeviceScanner.exe",
                                              "size":  866816,
-                                             "sha256":  "f1bd00b375fa64c29b0cc5098dfcf1410ee073a1e60d654afb0e51693b7e44f5"
+                                             "sha256":  "5ae9e88e75ebd280ba05301b68b401d75d4721566e448929ea8bcbf51fbef373"
                                          },
                                          {
                                              "path":  "Vst3ScannerHelper.exe",
                                              "size":  1972736,
-                                             "sha256":  "333fae065576c131a12b1eb78b4ba0938a676bc74bd84c46ab75388e37a74f1c"
+                                             "sha256":  "6d7c53a8084940e751ee216a7fdab16ad32b1984f25829d2f3ef7b9c2e790552"
                                          }
                                      ]
                        },
                        {
                            "id":  "uvr-mdx",
                            "version":  "1.2.0.1",
-                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.1.6/Singing-Stream-Savior-UVR-MDX-Runtime.s3spack",
-                           "sha256":  "cdce84010e54adc5611b1e7d1ea99c2509cbd878f890cea83920aef46583e164",
+                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.0/Singing-Stream-Savior-UVR-MDX-Runtime.s3spack",
+                           "sha256":  "d8d194570db35eaee0bc8d8df9fefe78dff3be5e4fb36cdd02d218bd9eae4649",
                            "size":  213746603,
                            "requiredForStartup":  false,
                            "capability":  "uvr-mdx",
@@ -2348,8 +2408,8 @@
                        {
                            "id":  "uvr-hp-models",
                            "version":  "1.2.0.1",
-                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.1.6/Singing-Stream-Savior-UVR-HP-Models.s3spack",
-                           "sha256":  "e19c0b299db2f696f60c16122c16b6c88344e36b92c8e161ba7b2da14e8e50e1",
+                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.0/Singing-Stream-Savior-UVR-HP-Models.s3spack",
+                           "sha256":  "2b04ab96467e80826a3b57ae826f63f3e9e25dcf96a289da56c610faa5cea8bc",
                            "size":  235235985,
                            "requiredForStartup":  false,
                            "capability":  "uvr-hp-models",
