@@ -1,28 +1,26 @@
 {
     "schemaVersion":  1,
     "channel":  "stable",
-    "version":  "2.2.2.1",
+    "version":  "2.2.2.2",
     "minimumLauncherVersion":  "1.0.0.0",
     "updatePriority":  "normal",
-    "publishedAt":  "2026-12-09T16:41:07.4034674+00:00",
-    "releaseNotesUrl":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.2.1",
+    "publishedAt":  "2026-12-13T04:05:22.4332680+00:00",
+    "releaseNotesUrl":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.2.2",
     "releaseNotes":  {
                          "defaultLocale":  "en",
                          "localizations":  [
                                                {
                                                    "locale":  "en",
-                                                   "summary":  "Refines OBS theme layouts, song-list scrolling and long-title readability.",
+                                                   "summary":  "Improves Advanced Audio routing, live lyric timing, and Launcher update recovery.",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
                                                                       "Join the Singing Stream Savior Discord community to ask questions, report issues, request features, discuss the app, or get update announcements. [Join the Discord community](https://discord.gg/3ST7NyCSrT)",
-                                                                      "Large song libraries and playlists now run much more efficiently, helping prevent app slowdowns.",
-                                                                      "ASIO settings now prevent a Settings refresh from reopening a driver already in use for playback or recording. Error messages are clearer when driver inspection fails or the Windows host window cannot be created.",
-                                                                      "Christmas Carol Garland song list now displays the first and last song rows and their backgrounds without clipping, and pauses for four seconds at the bottom.",
-                                                                      "Rainy Window song list removes extra lines between songs and uses continuous scrolling by default. Paged display remains available.",
-                                                                      "Silk Aurora song list fixes marquee scrolling on short titles and uses continuous scrolling by default.",
-                                                                      "Celestial Astrolabe, Coral Reef Sanctuary, and Glasswing Conservatory song lists pause for four seconds at the bottom. The Now Singing display in Coral Reef Sanctuary has also been fixed.",
-                                                                      "Christmas Snowglobe song list correctly displays the chat topic while idle or playing BGM. When a second song is added, the current long title completes one scrolling pass before the list switches.",
-                                                                      "Shared title and song-list motion adjusts the default marquee speed to the amount of text that overflows. Longer lists scroll faster within the theme\u0027s limit, and manually set title speeds are preserved."
+                                                                      "Advanced Audio now reports which stage failed during a routing attempt and clears the previous error after a successful retry.",
+                                                                      "Switching Windows Audio monitor devices preserves the stream output. If the new monitor cannot start, the app restores the previous device.",
+                                                                      "Improves startup stability with small ASIO buffers and adds routing details to exported diagnostics.",
+                                                                      "ASIO settings show the active driver’s available inputs, sample rates, and hardware buffer sizes. The two-input mix sends both microphones to the center. Monitoring can use the audio interface or another Windows playback device.",
+                                                                      "Lyric timing changes immediately refresh the current line in the main and floating lyric views during playback.",
+                                                                      "Launcher 1.3.0.2 lets you retry interrupted update recovery in the same window and verifies the restored files before launch."
                                                                   ],
                                                    "emphasizedItems":  [
 
@@ -30,18 +28,16 @@
                                                },
                                                {
                                                    "locale":  "zh-TW",
-                                                   "summary":  "改善 OBS 主題版面、歌單捲動及長歌名的閱讀體驗。",
+                                                   "summary":  "改善進階音訊路由、播放中的歌詞時間調整，以及 Launcher 更新復原。",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
                                                                       "歡迎加入歌回救星 Discord 群組，詢問使用問題、回報異常、許願新功能、參與討論或接收更新通知。[加入 Discord 群組](https://discord.gg/3ST7NyCSrT)",
-                                                                      "大型曲庫與歌單　大幅改善效率，避免軟體卡頓。",
-                                                                      "ASIO 設定　修正重新整理設定頁時，可能重複開啟播放或錄音中正在使用的驅動程式。改善驅動探測失敗及 Windows 宿主視窗建立失敗時的錯誤提示。",
-                                                                      "Christmas Carol Garland歌單　修正歌單首尾歌曲與底圖裁切，捲動到底部後停留 4 秒。",
-                                                                      "Rainy Window歌單　移除歌曲列之間多餘的橫線，預設改用連續捲動，仍可切換至分頁顯示。",
-                                                                      "Silk Aurora歌單　修正短歌名也會觸發跑馬燈的問題，歌單預設改用連續捲動。",
-                                                                      "Celestial Astrolabe、Coral Reef Sanctuary、Glasswing Conservatory歌單　捲動到底部後停留 4 秒，並修正 Coral Reef Sanctuary 的 Now Singing 顯示。",
-                                                                      "Christmas Snowglobe歌單　修正待機與 BGM 播放時的聊天話題顯示。新增第二首歌時，會讓原本的長歌名完成一輪捲動後再切換。",
-                                                                      "共用歌名與歌單動態　預設跑馬燈速度會依歌名溢出的長度調整。較長的歌單會在主題設定上限內適度加速，手動設定的標題速度會保留。"
+                                                                      "進階音訊會指出本次路由在哪一階段失敗。重試成功後會清除上一輪的錯誤提示。",
+                                                                      "切換 Windows Audio 監聽裝置時會維持直播輸出。新裝置無法啟動時，會恢復原監聽裝置。",
+                                                                      "改善小 ASIO 緩衝下的啟動穩定性，匯出的診斷資料也會記錄路由失敗階段。",
+                                                                      "ASIO 設定會顯示使用中驅動提供的輸入、取樣率和硬體 Buffer。雙輸入可混合至中央，監聽也可改用其他 Windows 播放裝置。",
+                                                                      "播放中調整歌詞 offset 時，主畫面和浮動歌詞視窗會立即更新目前顯示的歌詞。",
+                                                                      "Launcher 1.3.0.2 可在原視窗重試中斷的更新復原，並在啟動前驗證還原的檔案。"
                                                                   ],
                                                    "emphasizedItems":  [
 
@@ -49,18 +45,16 @@
                                                },
                                                {
                                                    "locale":  "zh-CN",
-                                                   "summary":  "改善 OBS 主题布局、歌单滚动及长歌名的阅读体验。",
+                                                   "summary":  "改进高级音频路由、播放中的歌词时间调整以及 Launcher 更新恢复。",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
                                                                       "欢迎加入歌回救星 Discord 群组，咨询使用问题、反馈异常、提出功能建议、参与讨论或接收更新通知。[加入 Discord 群组](https://discord.gg/3ST7NyCSrT)",
-                                                                      "大型曲库与歌单　大幅提升处理效率，避免软件卡顿。",
-                                                                      "ASIO 设置　修复刷新设置页面时可能重复打开正在播放或录音的驱动程序的问题。改进驱动探测失败及 Windows 宿主窗口创建失败时的错误提示。",
-                                                                      "Christmas Carol Garland 歌单　修复歌单首尾歌曲及背景被裁切的问题，滚动到底部后停留 4 秒。",
-                                                                      "Rainy Window 歌单　移除歌曲行之间多余的横线，默认使用连续滚动，仍可切换为分页显示。",
-                                                                      "Silk Aurora 歌单　修复短歌名也会触发跑马灯的问题，歌单默认使用连续滚动。",
-                                                                      "Celestial Astrolabe、Coral Reef Sanctuary、Glasswing Conservatory 歌单　滚动到底部后停留 4 秒，并修复 Coral Reef Sanctuary 的 Now Singing 显示。",
-                                                                      "Christmas Snowglobe 歌单　修复待机及播放 BGM 时的聊天话题显示。添加第二首歌时，会让当前的长歌名滚动一轮后再切换。",
-                                                                      "共用歌名与歌单动效　默认跑马灯速度会根据歌名溢出的长度调整。较长的歌单会在主题设置的上限内适度加速，手动设置的标题速度会保留。"
+                                                                      "高级音频会指出本次路由在哪个阶段失败。重试成功后会清除上一次的错误提示。",
+                                                                      "切换 Windows Audio 监听设备时会保持直播输出。新设备无法启动时，会恢复原来的监听设备。",
+                                                                      "改善小 ASIO 缓冲区下的启动稳定性，导出的诊断资料也会记录路由失败的阶段。",
+                                                                      "ASIO 设置会显示使用中的驱动提供的输入、采样率和硬件缓冲区。双输入可混合至中央，监听也可改用其他 Windows 播放设备。",
+                                                                      "播放中调整歌词偏移时，主界面和浮动歌词窗口会立即更新当前显示的歌词。",
+                                                                      "Launcher 1.3.0.2 可在原窗口重试中断的更新恢复，并在启动前验证还原的文件。"
                                                                   ],
                                                    "emphasizedItems":  [
 
@@ -68,18 +62,16 @@
                                                },
                                                {
                                                    "locale":  "ja",
-                                                   "summary":  "OBS テーマのレイアウト、曲リストのスクロール、長い曲名の読みやすさを改善しました。",
+                                                   "summary":  "詳細オーディオのルーティング、再生中の歌詞のタイミング調整、Launcher の更新復旧を改善しました。",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
                                                                       "歌回救星の Discord コミュニティでは、使い方の質問、不具合報告、機能のリクエスト、情報交換ができます。アップデートのお知らせもご覧いただけます。[Discord に参加する](https://discord.gg/3ST7NyCSrT)",
-                                                                      "曲数の多いライブラリとプレイリスト の処理効率を大幅に改善し、アプリの動作が重くなりにくくしました。",
-                                                                      "ASIO 設定 の更新時に、再生や録音に使用中のドライバーを再度開くことがある問題を修正しました。ドライバーの検出や Windows ホストウィンドウの作成に失敗した際のエラー表示も改善しました。",
-                                                                      "Christmas Carol Garland の曲リスト では、先頭と末尾の行や背景が切れる問題を修正し、末尾で 4 秒間停止するようにしました。",
-                                                                      "Rainy Window の曲リスト では、曲の間に表示される余分な横線を削除しました。既定は連続スクロールで、ページ切り替え表示も選べます。",
-                                                                      "Silk Aurora の曲リスト では、短い曲名でもマーキーが動く問題を修正し、既定を連続スクロールに変更しました。",
-                                                                      "Celestial Astrolabe、Coral Reef Sanctuary、Glasswing Conservatory の曲リスト は末尾で 4 秒間停止するようになりました。Coral Reef Sanctuary の Now Singing 表示も修正しました。",
-                                                                      "Christmas Snowglobe の曲リスト では、待機中や BGM 再生中のトークテーマ表示を修正しました。2 曲目を追加すると、表示中の長い曲名が一巡してから切り替わります。",
-                                                                      "共通の曲名と曲リストの動き では、曲名が表示幅からはみ出す長さに応じて既定のマーキー速度を調整します。曲数の多いリストはテーマ設定の上限内で加速し、手動で設定した曲名のスクロール速度は維持されます。"
+                                                                      "詳細オーディオのルーティングで失敗した段階を表示します。再試行に成功すると、前回のエラー表示が消えます。",
+                                                                      "Windows Audio のモニター機器を切り替えても配信出力を維持します。新しい機器を起動できない場合は元の機器に戻ります。",
+                                                                      "小さい ASIO バッファでの起動を安定させ、書き出した診断データにルーティングの失敗段階を記録します。",
+                                                                      "使用中の ASIO ドライバーで利用できる入力、サンプルレート、ハードウェアバッファーを表示します。2 つの入力は中央にミックスでき、モニターには別の Windows 再生機器も選べます。",
+                                                                      "再生中に歌詞のオフセットを調整すると、メイン画面とフローティング歌詞ウィンドウにすぐ反映されます。",
+                                                                      "Launcher 1.3.0.2 では、中断した更新の復旧を同じウィンドウで再試行でき、起動前に復元したファイルを検証します。"
                                                                   ],
                                                    "emphasizedItems":  [
 
@@ -87,18 +79,16 @@
                                                },
                                                {
                                                    "locale":  "ko",
-                                                   "summary":  "OBS 테마 레이아웃, 곡 목록 스크롤 및 긴 곡 제목의 가독성을 개선했습니다.",
+                                                   "summary":  "고급 오디오 라우팅, 재생 중 가사 타이밍 조정 및 Launcher 업데이트 복구를 개선했습니다.",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
                                                                       "Singing Stream Savior Discord 커뮤니티에 참여해 사용법을 질문하거나 문제를 신고하고, 기능을 제안하거나 다른 사용자와 의견을 나눌 수 있습니다. 업데이트 소식도 받아 보세요. [Discord 커뮤니티 참여하기](https://discord.gg/3ST7NyCSrT)",
-                                                                      "곡이 많은 라이브러리와 재생 목록의 처리 효율을 크게 높여 앱이 느려지는 현상을 줄였습니다.",
-                                                                      "ASIO 설정을 새로 고칠 때 재생 또는 녹음에 사용 중인 드라이버를 다시 열 수 있는 문제를 수정했습니다. 드라이버 검사나 Windows 호스트 창 생성에 실패했을 때 표시되는 오류 메시지도 개선했습니다.",
-                                                                      "Christmas Carol Garland 곡 목록에서 첫 행과 마지막 행 및 배경이 잘리는 문제를 수정했습니다. 목록 하단에서 4초 동안 멈춥니다.",
-                                                                      "Rainy Window 곡 목록에서 곡 사이의 불필요한 가로선을 제거했습니다. 기본값은 연속 스크롤이며 페이지 방식도 선택할 수 있습니다.",
-                                                                      "Silk Aurora 곡 목록에서 짧은 곡 제목에도 마키 스크롤이 시작되는 문제를 수정하고 기본값을 연속 스크롤로 변경했습니다.",
-                                                                      "Celestial Astrolabe, Coral Reef Sanctuary, Glasswing Conservatory 곡 목록은 하단에서 4초 동안 멈춥니다. Coral Reef Sanctuary의 Now Singing 표시도 수정했습니다.",
-                                                                      "Christmas Snowglobe 곡 목록에서 대기 중이거나 BGM이 재생되는 동안의 대화 주제 표시를 수정했습니다. 두 번째 곡을 추가하면 현재의 긴 곡 제목이 한 번 끝까지 스크롤된 뒤 전환됩니다.",
-                                                                      "공통 곡 제목 및 목록 동작에서 제목이 표시 영역을 벗어나는 길이에 따라 기본 마키 속도를 조정합니다. 긴 목록은 테마 설정의 한도 내에서 더 빠르게 스크롤되며, 직접 설정한 제목 스크롤 속도는 유지됩니다."
+                                                                      "고급 오디오 라우팅에서 실패한 단계를 표시합니다. 다시 시도해 성공하면 이전 오류 표시가 지워집니다.",
+                                                                      "Windows Audio 모니터링 장치를 전환하는 동안 방송 출력을 유지합니다. 새 장치를 시작할 수 없으면 이전 장치로 돌아갑니다.",
+                                                                      "작은 ASIO 버퍼에서의 시작 안정성을 개선하고, 내보낸 진단 데이터에 라우팅이 실패한 단계를 기록합니다.",
+                                                                      "사용 중인 ASIO 드라이버에서 지원하는 입력, 샘플 레이트, 하드웨어 버퍼를 표시합니다. 두 입력을 중앙으로 믹스할 수 있으며 다른 Windows 재생 장치도 모니터링에 사용할 수 있습니다.",
+                                                                      "재생 중 가사 오프셋을 조정하면 메인 화면과 플로팅 가사 창의 현재 가사가 즉시 갱신됩니다.",
+                                                                      "Launcher 1.3.0.2에서는 같은 창에서 중단된 업데이트 복구를 다시 시도할 수 있으며, 실행 전에 복원된 파일을 검증합니다."
                                                                   ],
                                                    "emphasizedItems":  [
 
@@ -107,33 +97,33 @@
                                            ]
                      },
     "launcher":  {
-                     "version":  "1.3.0.1",
-                     "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.1/Singing-Stream-Savior-Launcher.exe",
-                     "sha256":  "731d42a5698f38d7c8eb0f926a1634ea0eb580bbd15ab0c08fd18aab5a691ce1",
-                     "size":  2452992
+                     "version":  "1.3.0.2",
+                     "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.2/Singing-Stream-Savior-Launcher.exe",
+                     "sha256":  "daa591534758f219d87a3b474a4a6fe72709c46b11086561ec4969efe14fe20f",
+                     "size":  2486272
                  },
     "files":  [
                   {
                       "component":  "application",
                       "path":  "Singing Stream Savior/Singing Stream Savior.exe",
-                      "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.1/Singing-Stream-Savior.exe",
-                      "sha256":  "40b1418c53a85f561aeb80dfe8c5da94acb765f445472d73b6c9cdcffb82ed0f",
-                      "size":  62921216
+                      "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.2/Singing-Stream-Savior.exe",
+                      "sha256":  "a9f35dc5398702e6eb95a524783b9159d9807b422bcb374b9ebfd5ab670a6aae",
+                      "size":  63169024
                   }
               ],
     "runtimePack":  {
                         "version":  "1.0.0.22",
-                        "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.1/Singing-Stream-Savior-Runtime.s3spack",
-                        "sha256":  "75ea1fc2d7790fc97196ca99e98d2a484e40e654beedb525271c87e4a6cd2598",
-                        "size":  114042920
+                        "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.2/Singing-Stream-Savior-Runtime.s3spack",
+                        "sha256":  "4b494c3e1184021b95f43141898199eab3a10f155e6f30203b817a8e67ffa275",
+                        "size":  114045426
                     },
     "packagesV2":  [
                        {
                            "id":  "application-runtime",
                            "version":  "1.0.0.22",
-                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.1/Singing-Stream-Savior-Application-Runtime.s3spack",
-                           "sha256":  "702e88b832903a8461a7e81a478209474348079aef0b5efd3e82787ec6054363",
-                           "size":  115229090,
+                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.2/Singing-Stream-Savior-Application-Runtime.s3spack",
+                           "sha256":  "c007d6f7f807d9ab835b86d97117f1f3fd871243a8c59de0b0af832ccdcdc568",
+                           "size":  115232035,
                            "requiredForStartup":  false,
                            "capability":  "application-runtime",
                            "files":  [
@@ -660,12 +650,12 @@
                                          {
                                              "path":  "ObsConnector/installer/S3SObsConnectorInstaller.exe",
                                              "size":  406016,
-                                             "sha256":  "aba69586bda7d7b380a0b5ea3410bd5ad7ae5783b64cdfaff00352f854835e6c"
+                                             "sha256":  "ea6ce2e3677883dc877fb57b8505c7fee19523046fb93d27e2e6a4a078f648db"
                                          },
                                          {
                                              "path":  "ObsConnector/plugin/s3s-obs-audio/bin/64bit/s3s-obs-audio.dll",
                                              "size":  48128,
-                                             "sha256":  "5b3c091b912b514cad817f9d4f3ac99360568d572e1a04f063e126343c901699"
+                                             "sha256":  "f3a01482f9e411606faa1d64c7fddafcd8fbf58ce3f1decd3700aeb7587dcaf8"
                                          },
                                          {
                                              "path":  "ObsConnector/plugin/s3s-obs-audio/data/locale/en-US.ini",
@@ -695,7 +685,7 @@
                                          {
                                              "path":  "ObsConnector/plugin/s3s-obs-audio/manifest.sha256",
                                              "size":  631,
-                                             "sha256":  "b9c8a851240873b72e1a9f688ab744f0890c640bbae9c50a695b84a8397a29d2"
+                                             "sha256":  "03fb5ec112ffeda145c375e3a5bab21cfa1d4091b0461df4db0c8fbfabe42403"
                                          },
                                          {
                                              "path":  "Licenses/Apache-2.0.txt",
@@ -709,8 +699,8 @@
                                          },
                                          {
                                              "path":  "Licenses/ASIO-Helper-Source.zip",
-                                             "size":  67136,
-                                             "sha256":  "de66f13e3d55d9c08aa8c8c4d77206200ce40deb4c6bfe8e81083ca836af4567"
+                                             "size":  68029,
+                                             "sha256":  "7355ee548f8fa88f6d4e8618769085aab4e025cff4a7f66da69b18ce7d025ce3"
                                          },
                                          {
                                              "path":  "Licenses/Bodoni-Moda-OFL-1.1.txt",
@@ -790,7 +780,7 @@
                                          {
                                              "path":  "Licenses/GPL-Corresponding-Source.json",
                                              "size":  2158,
-                                             "sha256":  "561e9f1d4cfa87cf59a3e11df10c3df0e74f61971392b2b9261eb8ad7654fb91"
+                                             "sha256":  "31cc6906a647cbf36c84b3671352662f662a2b29862e2062c62ca3db4dc7d768"
                                          },
                                          {
                                              "path":  "Licenses/HP-DirectML-1.15.4-CODE-MIT.txt",
@@ -914,8 +904,8 @@
                                          },
                                          {
                                              "path":  "Licenses/OBS-Audio-Connector-Source.zip",
-                                             "size":  352958,
-                                             "sha256":  "b56ad454848319d1dc32427fe4b3a94d38c724958cff1be3d7f8a404a5437ba5"
+                                             "size":  354524,
+                                             "sha256":  "eba1ee5f6fd045537d1093798f66c0e1649b8a084f9cad83246682e10ce34e70"
                                          },
                                          {
                                              "path":  "Licenses/ONNX-Runtime-MIT.txt",
@@ -1164,31 +1154,31 @@
                                          },
                                          {
                                              "path":  "S3SAsioBridge.exe",
-                                             "size":  98816,
-                                             "sha256":  "3068d9f2da47fdaac11947d471abee2ff25afe86883b502cdb11fdff18bcd702"
+                                             "size":  99328,
+                                             "sha256":  "5ef3c114ff2500651dc041fcadc1cd10836d4c4908239ea64932b93293e46792"
                                          },
                                          {
                                              "path":  "S3SAsioProbe.exe",
                                              "size":  48640,
-                                             "sha256":  "9977ea31f01ba0d68b6b0c3d607d04b2065d35c904ba7c15b92bc32277bd5b55"
+                                             "sha256":  "b8881cfff468ee319f93c6845234769a62e6fb8e579a0c9757d52a67117c4a83"
                                          },
                                          {
                                              "path":  "S3SAudioDeviceScanner.exe",
                                              "size":  866816,
-                                             "sha256":  "65165b8770ad7548cbe936e6657c07b517eb41bb497f6727f5ff66a25cf1754a"
+                                             "sha256":  "245778e3e3d1ab34306ca4c9e27cbe55eb8f19ff284de8117002f2a61bb9bb4d"
                                          },
                                          {
                                              "path":  "Vst3ScannerHelper.exe",
-                                             "size":  1972736,
-                                             "sha256":  "76e476734c8d8e0b5ba94d18e1347ea93e707f29649404b03e86dc4914c13606"
+                                             "size":  1973248,
+                                             "sha256":  "05d12fe816e5ffab1eaed192e2788571c3f185951566bb80df04fa6f15a2c14e"
                                          }
                                      ]
                        },
                        {
                            "id":  "uvr-mdx",
                            "version":  "1.2.0.1",
-                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.1/Singing-Stream-Savior-UVR-MDX-Runtime.s3spack",
-                           "sha256":  "26aba403667e9acc228886b1cd5fc325ab78fe086b79f4dfbd615aca7c1a29eb",
+                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.2/Singing-Stream-Savior-UVR-MDX-Runtime.s3spack",
+                           "sha256":  "d2d18c364bb987e8d417eae518bd988e9c664a898d1b1117eb311f387c8f91c2",
                            "size":  213746603,
                            "requiredForStartup":  false,
                            "capability":  "uvr-mdx",
@@ -2423,8 +2413,8 @@
                        {
                            "id":  "uvr-hp-models",
                            "version":  "1.2.0.1",
-                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.1/Singing-Stream-Savior-UVR-HP-Models.s3spack",
-                           "sha256":  "725ac717b88812fdbc466fc7d1c1cf453ab445c2b62d7e47917ea4ebff9fc731",
+                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.2/Singing-Stream-Savior-UVR-HP-Models.s3spack",
+                           "sha256":  "67769c03d2d7fae3259df1e197e530a6493fc7852460ac7f3bfef956f9b2842d",
                            "size":  235235985,
                            "requiredForStartup":  false,
                            "capability":  "uvr-hp-models",
