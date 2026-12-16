@@ -1,129 +1,129 @@
 {
     "schemaVersion":  1,
     "channel":  "stable",
-    "version":  "2.2.2.2",
+    "version":  "2.2.2.3",
     "minimumLauncherVersion":  "1.0.0.0",
-    "updatePriority":  "normal",
-    "publishedAt":  "2026-12-13T04:05:22.4332680+00:00",
-    "releaseNotesUrl":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.2.2",
+    "updatePriority":  "hotfix",
+    "publishedAt":  "2026-12-16T20:19:54.4413642+00:00",
+    "releaseNotesUrl":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.2.3",
     "releaseNotes":  {
                          "defaultLocale":  "en",
                          "localizations":  [
                                                {
                                                    "locale":  "en",
-                                                   "summary":  "Improves Advanced Audio routing, live lyric timing, and Launcher update recovery.",
+                                                   "summary":  "We recommend that everyone update to 2.2.2.3 for more reliable YouTube playback and downloads.",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
-                                                                      "Join the Singing Stream Savior Discord community to ask questions, report issues, request features, discuss the app, or get update announcements. [Join the Discord community](https://discord.gg/3ST7NyCSrT)",
-                                                                      "Advanced Audio now reports which stage failed during a routing attempt and clears the previous error after a successful retry.",
-                                                                      "Switching Windows Audio monitor devices preserves the stream output. If the new monitor cannot start, the app restores the previous device.",
-                                                                      "Improves startup stability with small ASIO buffers and adds routing details to exported diagnostics.",
-                                                                      "ASIO settings show the active driver’s available inputs, sample rates, and hardware buffer sizes. The two-input mix sends both microphones to the center. Monitoring can use the audio interface or another Windows playback device.",
-                                                                      "Lyric timing changes immediately refresh the current line in the main and floating lyric views during playback.",
-                                                                      "Launcher 1.3.0.2 lets you retry interrupted update recovery in the same window and verifies the restored files before launch."
+                                                                      "Important update for YouTube playback and downloads — Tracks with a silent intro can now start correctly. The app also handles fallback audio downloads more reliably.",
+                                                                      "The app now uses its built-in YouTube parser when the installed copy is older. If link resolution times out, it starts preparing backup audio right away.",
+                                                                      "If the temporary audio fallback cannot find a compatible format, the app can use the format selection from Download Audio. Size and time limits still apply.",
+                                                                      "While YouTube audio loads, a message in the lower left shows the wait time and any switch to backup audio. Press Stop to cancel. Playback errors no longer interrupt you with a dialog.",
+                                                                      "Playback and UVR messages distinguish a link that could not be read from audio that could not be opened. Export Diagnostics also records the step that failed.",
+                                                                      "Join the Singing Stream Savior Discord community to ask questions, report issues, request features, discuss the app, or get update announcements. [Join the Discord community](https://discord.gg/3ST7NyCSrT)"
                                                                   ],
                                                    "emphasizedItems":  [
-
+                                                                           "We recommend that everyone update to 2.2.2.3 for more reliable YouTube playback and downloads.",
+                                                                           "Important update for YouTube playback and downloads — Tracks with a silent intro can now start correctly. The app also handles fallback audio downloads more reliably."
                                                                        ]
                                                },
                                                {
                                                    "locale":  "zh-TW",
-                                                   "summary":  "改善進階音訊路由、播放中的歌詞時間調整，以及 Launcher 更新復原。",
+                                                   "summary":  "建議所有使用者更新至 2.2.2.3，改善 YouTube 伴奏的播放與下載。",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
-                                                                      "歡迎加入歌回救星 Discord 群組，詢問使用問題、回報異常、許願新功能、參與討論或接收更新通知。[加入 Discord 群組](https://discord.gg/3ST7NyCSrT)",
-                                                                      "進階音訊會指出本次路由在哪一階段失敗。重試成功後會清除上一輪的錯誤提示。",
-                                                                      "切換 Windows Audio 監聽裝置時會維持直播輸出。新裝置無法啟動時，會恢復原監聽裝置。",
-                                                                      "改善小 ASIO 緩衝下的啟動穩定性，匯出的診斷資料也會記錄路由失敗階段。",
-                                                                      "ASIO 設定會顯示使用中驅動提供的輸入、取樣率和硬體 Buffer。雙輸入可混合至中央，監聽也可改用其他 Windows 播放裝置。",
-                                                                      "播放中調整歌詞 offset 時，主畫面和浮動歌詞視窗會立即更新目前顯示的歌詞。",
-                                                                      "Launcher 1.3.0.2 可在原視窗重試中斷的更新復原，並在啟動前驗證還原的檔案。"
+                                                                      "【重要更新】YouTube 播放與下載　修正部分伴奏因開頭靜音而無法播放的問題，並改善備援音訊的下載方式。",
+                                                                      "已安裝的 YouTube 解析元件較舊時，會自動使用程式內建的新版。解析逾時後會直接準備備援音訊，減少重複等待。",
+                                                                      "暫存備援找不到相容格式時，可改用「下載音訊」的格式選擇方式。檔案大小與等候時間仍有上限。",
+                                                                      "等待 YouTube 音訊時，左下角泡泡會顯示等候秒數與備援進度，按「停止」即可取消。播放失敗時也會在左下角提示，不必先關閉對話框。",
+                                                                      "播放與 UVR 的提示會區分連結解析失敗與音訊開啟失敗。「匯出診斷資料」也會記錄失敗的步驟。",
+                                                                      "歡迎加入歌回救星 Discord 群組，詢問使用問題、回報異常、許願新功能、參與討論或接收更新通知。[加入 Discord 群組](https://discord.gg/3ST7NyCSrT)"
                                                                   ],
                                                    "emphasizedItems":  [
-
+                                                                           "建議所有使用者更新至 2.2.2.3，改善 YouTube 伴奏的播放與下載。",
+                                                                           "【重要更新】YouTube 播放與下載　修正部分伴奏因開頭靜音而無法播放的問題，並改善備援音訊的下載方式。"
                                                                        ]
                                                },
                                                {
                                                    "locale":  "zh-CN",
-                                                   "summary":  "改进高级音频路由、播放中的歌词时间调整以及 Launcher 更新恢复。",
+                                                   "summary":  "建议所有用户更新至 2.2.2.3，改善 YouTube 伴奏的播放与下载。",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
-                                                                      "欢迎加入歌回救星 Discord 群组，咨询使用问题、反馈异常、提出功能建议、参与讨论或接收更新通知。[加入 Discord 群组](https://discord.gg/3ST7NyCSrT)",
-                                                                      "高级音频会指出本次路由在哪个阶段失败。重试成功后会清除上一次的错误提示。",
-                                                                      "切换 Windows Audio 监听设备时会保持直播输出。新设备无法启动时，会恢复原来的监听设备。",
-                                                                      "改善小 ASIO 缓冲区下的启动稳定性，导出的诊断资料也会记录路由失败的阶段。",
-                                                                      "ASIO 设置会显示使用中的驱动提供的输入、采样率和硬件缓冲区。双输入可混合至中央，监听也可改用其他 Windows 播放设备。",
-                                                                      "播放中调整歌词偏移时，主界面和浮动歌词窗口会立即更新当前显示的歌词。",
-                                                                      "Launcher 1.3.0.2 可在原窗口重试中断的更新恢复，并在启动前验证还原的文件。"
+                                                                      "【重要更新】YouTube 播放与下载　修复部分伴奏因开头静音而无法播放的问题，并改进备用音频的下载方式。",
+                                                                      "如果已安装的 YouTube 解析组件较旧，软件会自动使用内置的新版。解析超时后会直接准备备用音频，减少重复等待。",
+                                                                      "临时音频备用方案找不到兼容格式时，可改用「下载音频」的格式选择方式。文件大小和等待时间仍有限制。",
+                                                                      "等待 YouTube 音频时，左下角气泡会显示等待秒数与备用音频的准备进度，按“停止”即可取消。播放失败时也会在左下角提示，无需关闭对话框。",
+                                                                      "播放与 UVR 的提示会区分链接解析失败和音频打开失败。“导出诊断数据”也会记录失败的步骤。",
+                                                                      "欢迎加入歌回救星 Discord 群组，咨询使用问题、反馈异常、提出功能建议、参与讨论或接收更新通知。[加入 Discord 群组](https://discord.gg/3ST7NyCSrT)"
                                                                   ],
                                                    "emphasizedItems":  [
-
+                                                                           "建议所有用户更新至 2.2.2.3，改善 YouTube 伴奏的播放与下载。",
+                                                                           "【重要更新】YouTube 播放与下载　修复部分伴奏因开头静音而无法播放的问题，并改进备用音频的下载方式。"
                                                                        ]
                                                },
                                                {
                                                    "locale":  "ja",
-                                                   "summary":  "詳細オーディオのルーティング、再生中の歌詞のタイミング調整、Launcher の更新復旧を改善しました。",
+                                                   "summary":  "YouTube 伴奏の再生とダウンロードを改善しました。すべての方に 2.2.2.3 への更新をおすすめします。",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
-                                                                      "歌回救星の Discord コミュニティでは、使い方の質問、不具合報告、機能のリクエスト、情報交換ができます。アップデートのお知らせもご覧いただけます。[Discord に参加する](https://discord.gg/3ST7NyCSrT)",
-                                                                      "詳細オーディオのルーティングで失敗した段階を表示します。再試行に成功すると、前回のエラー表示が消えます。",
-                                                                      "Windows Audio のモニター機器を切り替えても配信出力を維持します。新しい機器を起動できない場合は元の機器に戻ります。",
-                                                                      "小さい ASIO バッファでの起動を安定させ、書き出した診断データにルーティングの失敗段階を記録します。",
-                                                                      "使用中の ASIO ドライバーで利用できる入力、サンプルレート、ハードウェアバッファーを表示します。2 つの入力は中央にミックスでき、モニターには別の Windows 再生機器も選べます。",
-                                                                      "再生中に歌詞のオフセットを調整すると、メイン画面とフローティング歌詞ウィンドウにすぐ反映されます。",
-                                                                      "Launcher 1.3.0.2 では、中断した更新の復旧を同じウィンドウで再試行でき、起動前に復元したファイルを検証します。"
+                                                                      "【重要な更新】YouTube の再生とダウンロード　冒頭に無音部分がある一部の伴奏を再生できない問題を修正し、代替音声のダウンロード方法を改善しました。",
+                                                                      "インストール済みの YouTube 解析ツールが古い場合は、内蔵の新しいバージョンを使います。リンクの解析がタイムアウトしたときは、すぐに予備の音声を準備します。",
+                                                                      "一時音声の取得時に対応形式が見つからない場合は、音声ダウンロードと同じ方法で形式を選択できます。ファイルサイズと待ち時間の上限は変わりません。",
+                                                                      "YouTube 音声の読み込み中は、左下の通知に待ち時間と代替音声の準備状況が表示されます。「停止」でキャンセルできます。再生エラーもダイアログを開かずに通知します。",
+                                                                      "再生と UVR のエラー表示で、リンクの解析失敗と音声を開けない場合を区別できるようになりました。エクスポートした診断データにも失敗した処理が記録されます。",
+                                                                      "歌回救星の Discord コミュニティでは、使い方の質問、不具合報告、機能のリクエスト、情報交換ができます。アップデートのお知らせもご覧いただけます。[Discord に参加する](https://discord.gg/3ST7NyCSrT)"
                                                                   ],
                                                    "emphasizedItems":  [
-
+                                                                           "YouTube 伴奏の再生とダウンロードを改善しました。すべての方に 2.2.2.3 への更新をおすすめします。",
+                                                                           "【重要な更新】YouTube の再生とダウンロード　冒頭に無音部分がある一部の伴奏を再生できない問題を修正し、代替音声のダウンロード方法を改善しました。"
                                                                        ]
                                                },
                                                {
                                                    "locale":  "ko",
-                                                   "summary":  "고급 오디오 라우팅, 재생 중 가사 타이밍 조정 및 Launcher 업데이트 복구를 개선했습니다.",
+                                                   "summary":  "YouTube 반주 재생과 다운로드를 개선했습니다. 모든 사용자에게 2.2.2.3 업데이트를 권장합니다.",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
-                                                                      "Singing Stream Savior Discord 커뮤니티에 참여해 사용법을 질문하거나 문제를 신고하고, 기능을 제안하거나 다른 사용자와 의견을 나눌 수 있습니다. 업데이트 소식도 받아 보세요. [Discord 커뮤니티 참여하기](https://discord.gg/3ST7NyCSrT)",
-                                                                      "고급 오디오 라우팅에서 실패한 단계를 표시합니다. 다시 시도해 성공하면 이전 오류 표시가 지워집니다.",
-                                                                      "Windows Audio 모니터링 장치를 전환하는 동안 방송 출력을 유지합니다. 새 장치를 시작할 수 없으면 이전 장치로 돌아갑니다.",
-                                                                      "작은 ASIO 버퍼에서의 시작 안정성을 개선하고, 내보낸 진단 데이터에 라우팅이 실패한 단계를 기록합니다.",
-                                                                      "사용 중인 ASIO 드라이버에서 지원하는 입력, 샘플 레이트, 하드웨어 버퍼를 표시합니다. 두 입력을 중앙으로 믹스할 수 있으며 다른 Windows 재생 장치도 모니터링에 사용할 수 있습니다.",
-                                                                      "재생 중 가사 오프셋을 조정하면 메인 화면과 플로팅 가사 창의 현재 가사가 즉시 갱신됩니다.",
-                                                                      "Launcher 1.3.0.2에서는 같은 창에서 중단된 업데이트 복구를 다시 시도할 수 있으며, 실행 전에 복원된 파일을 검증합니다."
+                                                                      "[중요 업데이트] YouTube 재생 및 다운로드　시작 부분에 무음이 있는 일부 반주가 재생되지 않는 문제를 해결하고 대체 오디오 다운로드 방식을 개선했습니다.",
+                                                                      "설치된 YouTube 분석 도구가 이전 버전이면 앱에 내장된 최신 버전을 사용합니다. 링크 분석 시간이 초과되면 곧바로 대체 오디오를 준비합니다.",
+                                                                      "임시 오디오를 가져올 때 호환되는 형식이 없으면 오디오 다운로드와 같은 방식으로 형식을 선택할 수 있습니다. 파일 크기와 대기 시간 제한은 그대로 유지됩니다.",
+                                                                      "YouTube 오디오를 불러오는 동안 왼쪽 아래 알림에 대기 시간과 대체 오디오 준비 상태가 표시됩니다. 중지를 누르면 취소할 수 있습니다. 재생 오류도 대화 상자 대신 알림으로 표시됩니다.",
+                                                                      "재생 및 UVR 오류 메시지에서 링크 분석 실패와 오디오 열기 실패를 구분합니다. 내보낸 진단 데이터에도 실패한 단계가 기록됩니다.",
+                                                                      "Singing Stream Savior Discord 커뮤니티에 참여해 사용법을 질문하거나 문제를 신고하고, 기능을 제안하거나 다른 사용자와 의견을 나눌 수 있습니다. 업데이트 소식도 받아 보세요. [Discord 커뮤니티 참여하기](https://discord.gg/3ST7NyCSrT)"
                                                                   ],
                                                    "emphasizedItems":  [
-
+                                                                           "YouTube 반주 재생과 다운로드를 개선했습니다. 모든 사용자에게 2.2.2.3 업데이트를 권장합니다.",
+                                                                           "[중요 업데이트] YouTube 재생 및 다운로드　시작 부분에 무음이 있는 일부 반주가 재생되지 않는 문제를 해결하고 대체 오디오 다운로드 방식을 개선했습니다."
                                                                        ]
                                                }
                                            ]
                      },
     "launcher":  {
                      "version":  "1.3.0.2",
-                     "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.2/Singing-Stream-Savior-Launcher.exe",
-                     "sha256":  "daa591534758f219d87a3b474a4a6fe72709c46b11086561ec4969efe14fe20f",
+                     "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.3/Singing-Stream-Savior-Launcher.exe",
+                     "sha256":  "18f88722b00eb06613bab55ac3e2b676fb9c3242544aa57e9961f0c2dd7067e7",
                      "size":  2486272
                  },
     "files":  [
                   {
                       "component":  "application",
                       "path":  "Singing Stream Savior/Singing Stream Savior.exe",
-                      "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.2/Singing-Stream-Savior.exe",
-                      "sha256":  "a9f35dc5398702e6eb95a524783b9159d9807b422bcb374b9ebfd5ab670a6aae",
-                      "size":  63169024
+                      "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.3/Singing-Stream-Savior.exe",
+                      "sha256":  "61613ca7ed5457269bfc2e046d15a5585c28506a699e65494560791a6d855299",
+                      "size":  63216128
                   }
               ],
     "runtimePack":  {
-                        "version":  "1.0.0.22",
-                        "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.2/Singing-Stream-Savior-Runtime.s3spack",
-                        "sha256":  "4b494c3e1184021b95f43141898199eab3a10f155e6f30203b817a8e67ffa275",
-                        "size":  114045426
+                        "version":  "1.0.0.23",
+                        "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.3/Singing-Stream-Savior-Runtime.s3spack",
+                        "sha256":  "53e400f4faa304a936333f65d221178c1c0b44e8696b5c4cae493291acba0f48",
+                        "size":  114075455
                     },
     "packagesV2":  [
                        {
                            "id":  "application-runtime",
-                           "version":  "1.0.0.22",
-                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.2/Singing-Stream-Savior-Application-Runtime.s3spack",
-                           "sha256":  "c007d6f7f807d9ab835b86d97117f1f3fd871243a8c59de0b0af832ccdcdc568",
-                           "size":  115232035,
+                           "version":  "1.0.0.23",
+                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.3/Singing-Stream-Savior-Application-Runtime.s3spack",
+                           "sha256":  "954363d3fe5009ad985d0130f7082cab9ee57af5203e6d293b84c64200b8d867",
+                           "size":  115262019,
                            "requiredForStartup":  false,
                            "capability":  "application-runtime",
                            "files":  [
@@ -650,12 +650,12 @@
                                          {
                                              "path":  "ObsConnector/installer/S3SObsConnectorInstaller.exe",
                                              "size":  406016,
-                                             "sha256":  "ea6ce2e3677883dc877fb57b8505c7fee19523046fb93d27e2e6a4a078f648db"
+                                             "sha256":  "ae99b924da1a01604d8bb45c086c68748f2e24d52744bb2d756f1848a8f75582"
                                          },
                                          {
                                              "path":  "ObsConnector/plugin/s3s-obs-audio/bin/64bit/s3s-obs-audio.dll",
                                              "size":  48128,
-                                             "sha256":  "f3a01482f9e411606faa1d64c7fddafcd8fbf58ce3f1decd3700aeb7587dcaf8"
+                                             "sha256":  "89859d532cf8e56760f0e44edb52f8988227fcde4aad97f6bedf31031c1e3cf9"
                                          },
                                          {
                                              "path":  "ObsConnector/plugin/s3s-obs-audio/data/locale/en-US.ini",
@@ -685,7 +685,7 @@
                                          {
                                              "path":  "ObsConnector/plugin/s3s-obs-audio/manifest.sha256",
                                              "size":  631,
-                                             "sha256":  "03fb5ec112ffeda145c375e3a5bab21cfa1d4091b0461df4db0c8fbfabe42403"
+                                             "sha256":  "d4547510742039d85af07af61f0cbfd2b4386dd402256f0ab87f6a87873ca3c8"
                                          },
                                          {
                                              "path":  "Licenses/Apache-2.0.txt",
@@ -699,8 +699,8 @@
                                          },
                                          {
                                              "path":  "Licenses/ASIO-Helper-Source.zip",
-                                             "size":  68029,
-                                             "sha256":  "7355ee548f8fa88f6d4e8618769085aab4e025cff4a7f66da69b18ce7d025ce3"
+                                             "size":  68027,
+                                             "sha256":  "9dc41852e32289d3f0b7e6f6038ababe8e148e7661d76b83d86be42ddca581ff"
                                          },
                                          {
                                              "path":  "Licenses/Bodoni-Moda-OFL-1.1.txt",
@@ -780,7 +780,7 @@
                                          {
                                              "path":  "Licenses/GPL-Corresponding-Source.json",
                                              "size":  2158,
-                                             "sha256":  "31cc6906a647cbf36c84b3671352662f662a2b29862e2062c62ca3db4dc7d768"
+                                             "sha256":  "9eab1b7f2768a3d28639a4e40ee963e9164a63a3ca425470474b7fad5a21fe9d"
                                          },
                                          {
                                              "path":  "Licenses/HP-DirectML-1.15.4-CODE-MIT.txt",
@@ -904,8 +904,8 @@
                                          },
                                          {
                                              "path":  "Licenses/OBS-Audio-Connector-Source.zip",
-                                             "size":  354524,
-                                             "sha256":  "eba1ee5f6fd045537d1093798f66c0e1649b8a084f9cad83246682e10ce34e70"
+                                             "size":  354533,
+                                             "sha256":  "7dc8310b2a03e1fed1d302a4f1c8d07f91cb1c161d6c0e611f74220339f52f1c"
                                          },
                                          {
                                              "path":  "Licenses/ONNX-Runtime-MIT.txt",
@@ -1094,8 +1094,8 @@
                                          },
                                          {
                                              "path":  "Licenses/THIRD_PARTY_NOTICES.txt",
-                                             "size":  14609,
-                                             "sha256":  "6fee81ce489f939884497c3d6bc89faaa472315b036bd687b034819f7822315a"
+                                             "size":  14611,
+                                             "sha256":  "5ce5991b8be67db58d494e8f879cdbf9ea754c0d2475554b88e75c08718843f2"
                                          },
                                          {
                                              "path":  "Licenses/Ultimate-Vocal-Remover-MIT.txt",
@@ -1134,13 +1134,13 @@
                                          },
                                          {
                                              "path":  "Licenses/YtDlp-Helper-Embedded-Dependencies-NOTICE.txt",
-                                             "size":  3415,
-                                             "sha256":  "5dcb0de599b6acfb4c85ca2f1752d3d836848e6833fc327ff227699583ace264"
+                                             "size":  3568,
+                                             "sha256":  "8f1e63cda1d69338e7d9ff54d48aac31807fe01e58bd8fc5f27bf65ddec8b094"
                                          },
                                          {
                                              "path":  "Licenses/YtDlp-Helper-Runtime-Inventory.json",
-                                             "size":  105824,
-                                             "sha256":  "2fba14732c179f55dae48fbf33855b0f8667edfd40467a4a8625bee5085a1dcf"
+                                             "size":  105759,
+                                             "sha256":  "00b6800acecc3853f64753329fb11433629a204b239df2514d3431f1c78901e1"
                                          },
                                          {
                                              "path":  "Licenses/zlib-1.3.1-LICENSE.txt",
@@ -1149,36 +1149,36 @@
                                          },
                                          {
                                              "path":  "yt-dlp/ytdlp_helper.exe",
-                                             "size":  16547801,
-                                             "sha256":  "59c1e264055d1f893f81e9140c00a916ffee2f43219b2546b24e101559612673"
+                                             "size":  16577778,
+                                             "sha256":  "90fc9e72a94360bcfcfa3342698acef45e7d0a1c1214036f02d8db50bdda134e"
                                          },
                                          {
                                              "path":  "S3SAsioBridge.exe",
                                              "size":  99328,
-                                             "sha256":  "5ef3c114ff2500651dc041fcadc1cd10836d4c4908239ea64932b93293e46792"
+                                             "sha256":  "11e01b0ec85f5ee4c3ab145c30425ae63b85218fa6b3ae2ce090382bb68730f3"
                                          },
                                          {
                                              "path":  "S3SAsioProbe.exe",
                                              "size":  48640,
-                                             "sha256":  "b8881cfff468ee319f93c6845234769a62e6fb8e579a0c9757d52a67117c4a83"
+                                             "sha256":  "7f07a865f422a86b015d36c3c7f25a69441a7cb183abad885d0f6802b743b975"
                                          },
                                          {
                                              "path":  "S3SAudioDeviceScanner.exe",
                                              "size":  866816,
-                                             "sha256":  "245778e3e3d1ab34306ca4c9e27cbe55eb8f19ff284de8117002f2a61bb9bb4d"
+                                             "sha256":  "ce7d187480cb80366e28b671137cc334dfb9d3a6f83eda46f29aa32c0778a456"
                                          },
                                          {
                                              "path":  "Vst3ScannerHelper.exe",
                                              "size":  1973248,
-                                             "sha256":  "05d12fe816e5ffab1eaed192e2788571c3f185951566bb80df04fa6f15a2c14e"
+                                             "sha256":  "e7cb400dc260cb3a612b2240c3ea14fb638a665281dfcf4173961b92bd72bac8"
                                          }
                                      ]
                        },
                        {
                            "id":  "uvr-mdx",
                            "version":  "1.2.0.1",
-                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.2/Singing-Stream-Savior-UVR-MDX-Runtime.s3spack",
-                           "sha256":  "d2d18c364bb987e8d417eae518bd988e9c664a898d1b1117eb311f387c8f91c2",
+                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.3/Singing-Stream-Savior-UVR-MDX-Runtime.s3spack",
+                           "sha256":  "a85d6486e3c680ff2d08331a95b964678dbe94c71dd95b644c32bf1bf20d5ff7",
                            "size":  213746603,
                            "requiredForStartup":  false,
                            "capability":  "uvr-mdx",
@@ -2413,8 +2413,8 @@
                        {
                            "id":  "uvr-hp-models",
                            "version":  "1.2.0.1",
-                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.2/Singing-Stream-Savior-UVR-HP-Models.s3spack",
-                           "sha256":  "67769c03d2d7fae3259df1e197e530a6493fc7852460ac7f3bfef956f9b2842d",
+                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.3/Singing-Stream-Savior-UVR-HP-Models.s3spack",
+                           "sha256":  "4dd8b4958a72d5df23003f5713e487e5c5f6504f1d653f1f338b6db76edb5c4e",
                            "size":  235235985,
                            "requiredForStartup":  false,
                            "capability":  "uvr-hp-models",
