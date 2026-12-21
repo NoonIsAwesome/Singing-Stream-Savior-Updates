@@ -1,119 +1,109 @@
 {
     "schemaVersion":  1,
     "channel":  "stable",
-    "version":  "2.2.2.4",
+    "version":  "2.2.2.5",
     "minimumLauncherVersion":  "1.0.0.0",
     "updatePriority":  "hotfix",
-    "publishedAt":  "2026-12-19T03:07:45.5044414+00:00",
-    "releaseNotesUrl":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.2.4",
+    "publishedAt":  "2026-12-21T02:20:08.8683079+00:00",
+    "releaseNotesUrl":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.2.5",
     "releaseNotes":  {
                          "defaultLocale":  "en",
                          "localizations":  [
                                                {
                                                    "locale":  "en",
-                                                   "summary":  "Improved virtual audio output and OBS output selection in Advanced mode.",
+                                                   "summary":  "Fixed switching from OBS to VB-CABLE during playback with ASIO monitoring.",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
-                                                                      "Fixed an issue that could leave a virtual device such as VB-CABLE silent when starting a stream output with ASIO input.",
-                                                                      "After switching to a virtual device, the OBS option stays visible even if its status is temporarily unavailable. Reopen the output list to check again without changing the current output.",
-                                                                      "Large playlists open faster. The app checks for duplicate songs as it loads the project and keeps the original song order.",
+                                                                      "An inactive Windows monitor selection could block the switch. If the change is rejected, Stream Output now shows the previous destination.",
                                                                       "Join the Singing Stream Savior Discord community to ask questions, report issues, request features, discuss the app, or get update announcements. [Join the Discord community](https://discord.gg/3ST7NyCSrT)"
                                                                   ],
                                                    "emphasizedItems":  [
-                                                                           "Improved virtual audio output and OBS output selection in Advanced mode.",
-                                                                           "Fixed an issue that could leave a virtual device such as VB-CABLE silent when starting a stream output with ASIO input."
+                                                                           "Fixed switching from OBS to VB-CABLE during playback with ASIO monitoring.",
+                                                                           "An inactive Windows monitor selection could block the switch. If the change is rejected, Stream Output now shows the previous destination."
                                                                        ]
                                                },
                                                {
                                                    "locale":  "zh-TW",
-                                                   "summary":  "改善進階模式的虛擬音訊輸出與 OBS 直送選擇。",
+                                                   "summary":  "修正使用 ASIO 監聽時，播放中從 OBS 切換至 VB-CABLE 可能無聲的問題。",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
-                                                                      "修正使用 ASIO 輸入時，VB-CABLE 等虛擬裝置在直播輸出啟動後可能收不到聲音的問題。",
-                                                                      "切換到虛擬裝置後，即使暫時無法確認 OBS 狀態，直播輸出清單仍會保留 OBS 選項。重新展開清單即可再次檢查，不會更動目前的輸出。",
-                                                                      "加快大型歌單專案的開啟速度，載入時更快辨識重複歌曲，保留原本的歌曲順序。",
+                                                                      "先前選過的 Windows 監聽裝置不再阻擋切換。若切換失敗，直播輸出選單會回復原本的目的地。",
                                                                       "歡迎加入歌回救星 Discord 群組，詢問使用問題、回報異常、許願新功能、參與討論或接收更新通知。[加入 Discord 群組](https://discord.gg/3ST7NyCSrT)"
                                                                   ],
                                                    "emphasizedItems":  [
-                                                                           "改善進階模式的虛擬音訊輸出與 OBS 直送選擇。",
-                                                                           "修正使用 ASIO 輸入時，VB-CABLE 等虛擬裝置在直播輸出啟動後可能收不到聲音的問題。"
+                                                                           "修正使用 ASIO 監聽時，播放中從 OBS 切換至 VB-CABLE 可能無聲的問題。",
+                                                                           "先前選過的 Windows 監聽裝置不再阻擋切換。若切換失敗，直播輸出選單會回復原本的目的地。"
                                                                        ]
                                                },
                                                {
                                                    "locale":  "zh-CN",
-                                                   "summary":  "改善高级模式的虚拟音频输出与 OBS 直连选项。",
+                                                   "summary":  "修复使用 ASIO 监听时，播放中从 OBS 切换至 VB-CABLE 可能无声的问题。",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
-                                                                      "修复使用 ASIO 输入时，VB-CABLE 等虚拟设备在直播输出启动后可能收不到声音的问题。",
-                                                                      "切换到虚拟设备后，即使暂时无法确认 OBS 状态，直播输出列表仍会保留 OBS 选项。重新展开列表即可再次检查，不会更改当前输出。",
-                                                                      "提升大型歌单项目的打开速度，载入时更快识别重复歌曲，保留原有的歌曲顺序。",
+                                                                      "之前选择的 Windows 监听设备不再阻止切换。若切换失败，直播输出列表会恢复原来的目标。",
                                                                       "欢迎加入歌回救星 Discord 群组，咨询使用问题、反馈异常、提出功能建议、参与讨论或接收更新通知。[加入 Discord 群组](https://discord.gg/3ST7NyCSrT)"
                                                                   ],
                                                    "emphasizedItems":  [
-                                                                           "改善高级模式的虚拟音频输出与 OBS 直连选项。",
-                                                                           "修复使用 ASIO 输入时，VB-CABLE 等虚拟设备在直播输出启动后可能收不到声音的问题。"
+                                                                           "修复使用 ASIO 监听时，播放中从 OBS 切换至 VB-CABLE 可能无声的问题。",
+                                                                           "之前选择的 Windows 监听设备不再阻止切换。若切换失败，直播输出列表会恢复原来的目标。"
                                                                        ]
                                                },
                                                {
                                                    "locale":  "ja",
-                                                   "summary":  "詳細モードの仮想オーディオ出力と OBS への直接出力の選択を改善しました。",
+                                                   "summary":  "ASIO モニター使用中に再生しながら OBS から VB-CABLE に切り替えると無音になることがある問題を修正しました。",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
-                                                                      "ASIO 入力を使用して配信出力を開始すると、VB-CABLE などの仮想デバイスに音声が届かないことがある問題を修正しました。",
-                                                                      "仮想デバイスに切り替えた後、OBS の状態を一時的に確認できなくても、配信出力の一覧に OBS が残ります。一覧を開き直すと、現在の出力を変えずに再確認できます。",
-                                                                      "曲数の多いプロジェクトを開く時間を短縮しました。曲順を保ちながら、読み込み時の重複チェックを高速化しました。",
+                                                                      "以前選択した Windows モニター機器が切り替えを妨げないようにしました。切り替えに失敗した場合、配信出力の表示は元の出力先に戻ります。",
                                                                       "歌回救星の Discord コミュニティでは、使い方の質問、不具合報告、機能のリクエスト、情報交換ができます。アップデートのお知らせもご覧いただけます。[Discord に参加する](https://discord.gg/3ST7NyCSrT)"
                                                                   ],
                                                    "emphasizedItems":  [
-                                                                           "詳細モードの仮想オーディオ出力と OBS への直接出力の選択を改善しました。",
-                                                                           "ASIO 入力を使用して配信出力を開始すると、VB-CABLE などの仮想デバイスに音声が届かないことがある問題を修正しました。"
+                                                                           "ASIO モニター使用中に再生しながら OBS から VB-CABLE に切り替えると無音になることがある問題を修正しました。",
+                                                                           "以前選択した Windows モニター機器が切り替えを妨げないようにしました。切り替えに失敗した場合、配信出力の表示は元の出力先に戻ります。"
                                                                        ]
                                                },
                                                {
                                                    "locale":  "ko",
-                                                   "summary":  "고급 모드의 가상 오디오 출력과 OBS 직접 출력 선택을 개선했습니다.",
+                                                   "summary":  "ASIO 모니터링 중 재생하면서 OBS에서 VB-CABLE로 전환할 때 소리가 나지 않을 수 있던 문제를 수정했습니다.",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
-                                                                      "ASIO 입력으로 방송 출력을 시작할 때 VB-CABLE 등의 가상 장치에 소리가 전달되지 않을 수 있는 문제를 수정했습니다.",
-                                                                      "가상 장치로 전환한 뒤 OBS 상태를 일시적으로 확인할 수 없어도 방송 출력 목록에 OBS가 표시됩니다. 목록을 다시 열면 현재 출력을 변경하지 않고 상태를 다시 확인합니다.",
-                                                                      "곡이 많은 프로젝트를 더 빠르게 엽니다. 기존 곡 순서를 유지하면서 불러올 때 중복 곡을 더 빠르게 확인합니다.",
+                                                                      "이전에 선택한 Windows 모니터 장치가 전환을 막지 않도록 했습니다. 전환에 실패하면 방송 출력 목록에 기존 대상이 다시 표시됩니다.",
                                                                       "Singing Stream Savior Discord 커뮤니티에 참여해 사용법을 질문하거나 문제를 신고하고, 기능을 제안하거나 다른 사용자와 의견을 나눌 수 있습니다. 업데이트 소식도 받아 보세요. [Discord 커뮤니티 참여하기](https://discord.gg/3ST7NyCSrT)"
                                                                   ],
                                                    "emphasizedItems":  [
-                                                                           "고급 모드의 가상 오디오 출력과 OBS 직접 출력 선택을 개선했습니다.",
-                                                                           "ASIO 입력으로 방송 출력을 시작할 때 VB-CABLE 등의 가상 장치에 소리가 전달되지 않을 수 있는 문제를 수정했습니다."
+                                                                           "ASIO 모니터링 중 재생하면서 OBS에서 VB-CABLE로 전환할 때 소리가 나지 않을 수 있던 문제를 수정했습니다.",
+                                                                           "이전에 선택한 Windows 모니터 장치가 전환을 막지 않도록 했습니다. 전환에 실패하면 방송 출력 목록에 기존 대상이 다시 표시됩니다."
                                                                        ]
                                                }
                                            ]
                      },
     "launcher":  {
                      "version":  "1.3.0.2",
-                     "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.4/Singing-Stream-Savior-Launcher.exe",
-                     "sha256":  "471822bec0b0ad4e1f83034ebc3bdd7dd74c2277495f91a4a6396479ccdf4eaa",
+                     "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.5/Singing-Stream-Savior-Launcher.exe",
+                     "sha256":  "e8d931e1a2bcec4334e34b0354667635d6f570215102a62903467516353885f5",
                      "size":  2486272
                  },
     "files":  [
                   {
                       "component":  "application",
                       "path":  "Singing Stream Savior/Singing Stream Savior.exe",
-                      "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.4/Singing-Stream-Savior.exe",
-                      "sha256":  "a6ea64950370f220039f59b76fc43b917e189541fd9046a3c5073f7855d31bf4",
-                      "size":  63209984
+                      "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.5/Singing-Stream-Savior.exe",
+                      "sha256":  "49d03893fa2fb5c71dad6f703fecd57917012fd1197d08584278745aeb744052",
+                      "size":  63217152
                   }
               ],
     "runtimePack":  {
                         "version":  "1.0.0.23",
-                        "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.4/Singing-Stream-Savior-Runtime.s3spack",
-                        "sha256":  "e4210be97d19c579082b3c547f03d79df74d4281fe785b6725fc3fef4f4e6f0b",
-                        "size":  114075460
+                        "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.5/Singing-Stream-Savior-Runtime.s3spack",
+                        "sha256":  "6fe8c8386cd1cbf86f25c9e8ed7e37a4c98c27116de4c33af3ccfa1b49aae96b",
+                        "size":  114075459
                     },
     "packagesV2":  [
                        {
                            "id":  "application-runtime",
                            "version":  "1.0.0.23",
-                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.4/Singing-Stream-Savior-Application-Runtime.s3spack",
-                           "sha256":  "e016dd3f218646d889527103a833ab9b7125ed4eed924b8403b0692303239a70",
-                           "size":  115262171,
+                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.5/Singing-Stream-Savior-Application-Runtime.s3spack",
+                           "sha256":  "629bb20c64d16004f77b1c482866974bb31967b2c29bf9e97dc173d89b74f495",
+                           "size":  115262074,
                            "requiredForStartup":  false,
                            "capability":  "application-runtime",
                            "files":  [
@@ -640,12 +630,12 @@
                                          {
                                              "path":  "ObsConnector/installer/S3SObsConnectorInstaller.exe",
                                              "size":  406016,
-                                             "sha256":  "0f49d7593fda1ba1d2f6a7e2d233fb87a9bef54e3ef26529f0993e6244e3fb25"
+                                             "sha256":  "b9ea74aaedfc58fa1e0664f3c06619a7ff15e9f75609d96b1b9d6293ed940025"
                                          },
                                          {
                                              "path":  "ObsConnector/plugin/s3s-obs-audio/bin/64bit/s3s-obs-audio.dll",
                                              "size":  48128,
-                                             "sha256":  "3cae8a715988871e6db749cc2be3f1667ef367f3d40757122955a5ad6b463849"
+                                             "sha256":  "2df4f52c2934f4353322e52646b423549fd3d77fce0ca1d74e9e706b41aa84f8"
                                          },
                                          {
                                              "path":  "ObsConnector/plugin/s3s-obs-audio/data/locale/en-US.ini",
@@ -675,7 +665,7 @@
                                          {
                                              "path":  "ObsConnector/plugin/s3s-obs-audio/manifest.sha256",
                                              "size":  631,
-                                             "sha256":  "9354d1b034301905b394545c5b0c195e165d5da40e20dce1e85d567b657f0222"
+                                             "sha256":  "a71b4112d70b1dc580bdf9d52461498fb27e121ecc95f972854cbdde52392fa0"
                                          },
                                          {
                                              "path":  "Licenses/Apache-2.0.txt",
@@ -689,8 +679,8 @@
                                          },
                                          {
                                              "path":  "Licenses/ASIO-Helper-Source.zip",
-                                             "size":  68030,
-                                             "sha256":  "aa7e7d65010f9c178bf43272d77094a23eb45fd8749f2dbc27a09d5d6515d045"
+                                             "size":  68031,
+                                             "sha256":  "033a7ad5e9045528727a3c25a541aeaf37cc580decc99a70af5e198e26c7931e"
                                          },
                                          {
                                              "path":  "Licenses/Bodoni-Moda-OFL-1.1.txt",
@@ -770,7 +760,7 @@
                                          {
                                              "path":  "Licenses/GPL-Corresponding-Source.json",
                                              "size":  2158,
-                                             "sha256":  "c39f2e57ef2a4a4eec0dccace61d9a260cbf760d66a7ea8d537af17504c13e0f"
+                                             "sha256":  "5319096b9e8bbd2461e1ebea7b864179c49428a378182dea31520ce8dc818a1f"
                                          },
                                          {
                                              "path":  "Licenses/HP-DirectML-1.15.4-CODE-MIT.txt",
@@ -894,8 +884,8 @@
                                          },
                                          {
                                              "path":  "Licenses/OBS-Audio-Connector-Source.zip",
-                                             "size":  354530,
-                                             "sha256":  "362988a0a6ae83bd4be6debb59a81ccf1dc787fd5dd3e875dab4823c58852791"
+                                             "size":  354528,
+                                             "sha256":  "f8f9f02e1f93447b12ab2369b25fe8da939d19bc3c5d55dfa516ac07abcee974"
                                          },
                                          {
                                              "path":  "Licenses/ONNX-Runtime-MIT.txt",
@@ -1145,30 +1135,30 @@
                                          {
                                              "path":  "S3SAsioBridge.exe",
                                              "size":  99328,
-                                             "sha256":  "0c48dfd207773f87a793430b89f62610e2ad80756a2be6083d4c29dc3cdedb87"
+                                             "sha256":  "02dc4ca1db61cd4d371f86d7aa063a8738951ec8f8dfce712068385b1a987cdf"
                                          },
                                          {
                                              "path":  "S3SAsioProbe.exe",
                                              "size":  48640,
-                                             "sha256":  "d665e1bde6e4bf92beba115c2ef293b51aabd4ee063edba0e2266b26b06e0621"
+                                             "sha256":  "fe97fe765269362488c95711f21f31a2ffa3c14f1095c617ade9c2ab28806167"
                                          },
                                          {
                                              "path":  "S3SAudioDeviceScanner.exe",
                                              "size":  866816,
-                                             "sha256":  "c374cdbebf25e7f68bbaa7c820ed82b138c7f2998bcb40438979a518c26c679b"
+                                             "sha256":  "01a7437a141054608f9d63ab1838f325a7121c02dc2a2a2771a2d517a3dfab63"
                                          },
                                          {
                                              "path":  "Vst3ScannerHelper.exe",
                                              "size":  1973248,
-                                             "sha256":  "e7da788e60243ad26fdcc811be44c8f4d6ded093de5b2a4ec501fff4d1515168"
+                                             "sha256":  "da39f0237daceff26f5190dc505445c4c6a0b4463d771a490ada9d10c9028ee5"
                                          }
                                      ]
                        },
                        {
                            "id":  "uvr-mdx",
                            "version":  "1.2.0.1",
-                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.4/Singing-Stream-Savior-UVR-MDX-Runtime.s3spack",
-                           "sha256":  "06b9e7620aa344c7d4f6fdcad5b60f3d5c0e60851fca2fcf5ad149445ee7561f",
+                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.5/Singing-Stream-Savior-UVR-MDX-Runtime.s3spack",
+                           "sha256":  "b23390c0efc2a8fcd6a9c011a534903b424ebad5f54af0736153e55e120f247a",
                            "size":  213746603,
                            "requiredForStartup":  false,
                            "capability":  "uvr-mdx",
@@ -2403,8 +2393,8 @@
                        {
                            "id":  "uvr-hp-models",
                            "version":  "1.2.0.1",
-                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.4/Singing-Stream-Savior-UVR-HP-Models.s3spack",
-                           "sha256":  "9bac00a439cdca7063f92dd2ee897f8f6c57b9bde29d832f71bd264025e3708a",
+                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.5/Singing-Stream-Savior-UVR-HP-Models.s3spack",
+                           "sha256":  "6984492f016656b12b2df14905290004bdcf73728dea920a7376466b70bda0d5",
                            "size":  235235985,
                            "requiredForStartup":  false,
                            "capability":  "uvr-hp-models",
