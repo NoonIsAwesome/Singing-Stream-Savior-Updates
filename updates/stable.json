@@ -1,109 +1,119 @@
 {
     "schemaVersion":  1,
     "channel":  "stable",
-    "version":  "2.2.2.5",
+    "version":  "2.2.2.6",
     "minimumLauncherVersion":  "1.0.0.0",
-    "updatePriority":  "hotfix",
-    "publishedAt":  "2026-12-21T02:20:08.8683079+00:00",
-    "releaseNotesUrl":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.2.5",
+    "updatePriority":  "normal",
+    "publishedAt":  "2026-12-23T20:02:10.0981698+00:00",
+    "releaseNotesUrl":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/tag/v2.2.2.6",
     "releaseNotes":  {
                          "defaultLocale":  "en",
                          "localizations":  [
                                                {
                                                    "locale":  "en",
-                                                   "summary":  "Fixed switching from OBS to VB-CABLE during playback with ASIO monitoring.",
+                                                   "summary":  "Improved YouTube audio, lyrics editing and update recovery.",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
-                                                                      "An inactive Windows monitor selection could block the switch. If the change is rejected, Stream Output now shows the previous destination.",
+                                                                      "Playback, downloads and UVR can retry expired public audio links. Requests stop when YouTube asks for verification or limits requests.",
+                                                                      "Save unfinished lyrics as a draft or apply them as plain text without timed highlighting or OBS lyrics.",
+                                                                      "Nine themes keep their default look. For clearer text on light backgrounds, increase background opacity in the theme settings.",
+                                                                      "Stream Output restores the previous destination if applying a change fails. Launcher gives clearer recovery instructions after interrupted updates.",
                                                                       "Join the Singing Stream Savior Discord community to ask questions, report issues, request features, discuss the app, or get update announcements. [Join the Discord community](https://discord.gg/3ST7NyCSrT)"
                                                                   ],
                                                    "emphasizedItems":  [
-                                                                           "Fixed switching from OBS to VB-CABLE during playback with ASIO monitoring.",
-                                                                           "An inactive Windows monitor selection could block the switch. If the change is rejected, Stream Output now shows the previous destination."
+
                                                                        ]
                                                },
                                                {
                                                    "locale":  "zh-TW",
-                                                   "summary":  "修正使用 ASIO 監聽時，播放中從 OBS 切換至 VB-CABLE 可能無聲的問題。",
+                                                   "summary":  "改善 YouTube 音訊、歌詞編輯與更新復原。",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
-                                                                      "先前選過的 Windows 監聽裝置不再阻擋切換。若切換失敗，直播輸出選單會回復原本的目的地。",
+                                                                      "播放、下載及 UVR 去人聲可重新取得失效的公開音訊連結。遇到 YouTube 要求驗證或限制請求時會停止重試。",
+                                                                      "歌詞尚未標完時間也能儲存草稿，或先套用為純文字。純文字不會逐句高亮或顯示於 OBS。",
+                                                                      "九款主題保留原本的預設外觀。若淺色背景上的文字不夠清楚，可在主題設定提高背景不透明度。",
+                                                                      "直播輸出變更失敗時會還原原本的目的地。更新中斷時，啟動器會提供更清楚的復原指引。",
                                                                       "歡迎加入歌回救星 Discord 群組，詢問使用問題、回報異常、許願新功能、參與討論或接收更新通知。[加入 Discord 群組](https://discord.gg/3ST7NyCSrT)"
                                                                   ],
                                                    "emphasizedItems":  [
-                                                                           "修正使用 ASIO 監聽時，播放中從 OBS 切換至 VB-CABLE 可能無聲的問題。",
-                                                                           "先前選過的 Windows 監聽裝置不再阻擋切換。若切換失敗，直播輸出選單會回復原本的目的地。"
+
                                                                        ]
                                                },
                                                {
                                                    "locale":  "zh-CN",
-                                                   "summary":  "修复使用 ASIO 监听时，播放中从 OBS 切换至 VB-CABLE 可能无声的问题。",
+                                                   "summary":  "改善 YouTube 音频、歌词编辑与更新恢复。",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
-                                                                      "之前选择的 Windows 监听设备不再阻止切换。若切换失败，直播输出列表会恢复原来的目标。",
+                                                                      "播放、下载及 UVR 去人声可重新获取失效的公开音频链接。遇到 YouTube 要求验证或限制请求时会停止重试。",
+                                                                      "歌词还没标完时间也能保存草稿，或先应用为纯文本。纯文本不会逐句高亮或显示在 OBS 中。",
+                                                                      "九款主题保留原来的默认外观。如果浅色背景上的文字不够清晰，可在主题设置中提高背景不透明度。",
+                                                                      "直播输出更改失败时会恢复原目标。更新中断时，启动器会提供更清楚的恢复指引。",
                                                                       "欢迎加入歌回救星 Discord 群组，咨询使用问题、反馈异常、提出功能建议、参与讨论或接收更新通知。[加入 Discord 群组](https://discord.gg/3ST7NyCSrT)"
                                                                   ],
                                                    "emphasizedItems":  [
-                                                                           "修复使用 ASIO 监听时，播放中从 OBS 切换至 VB-CABLE 可能无声的问题。",
-                                                                           "之前选择的 Windows 监听设备不再阻止切换。若切换失败，直播输出列表会恢复原来的目标。"
+
                                                                        ]
                                                },
                                                {
                                                    "locale":  "ja",
-                                                   "summary":  "ASIO モニター使用中に再生しながら OBS から VB-CABLE に切り替えると無音になることがある問題を修正しました。",
+                                                   "summary":  "YouTube 音声、歌詞編集、更新の復旧を改善しました。",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
-                                                                      "以前選択した Windows モニター機器が切り替えを妨げないようにしました。切り替えに失敗した場合、配信出力の表示は元の出力先に戻ります。",
+                                                                      "再生、ダウンロード、UVR でのボーカル除去時に、期限切れの公開音声リンクを再取得します。認証要求やリクエスト制限がある場合は再試行を停止します。",
+                                                                      "時間指定が途中の歌詞も下書き保存できます。プレーンテキストで適用すると行の強調表示や OBS 表示は行いません。",
+                                                                      "9種類のテーマで従来の初期デザインを維持しました。明るい背景で文字が読みにくい場合は、テーマ設定で背景の不透明度を上げてください。",
+                                                                      "配信出力の変更に失敗すると元の出力先に戻ります。更新中断時の復旧案内を改善しました。",
                                                                       "歌回救星の Discord コミュニティでは、使い方の質問、不具合報告、機能のリクエスト、情報交換ができます。アップデートのお知らせもご覧いただけます。[Discord に参加する](https://discord.gg/3ST7NyCSrT)"
                                                                   ],
                                                    "emphasizedItems":  [
-                                                                           "ASIO モニター使用中に再生しながら OBS から VB-CABLE に切り替えると無音になることがある問題を修正しました。",
-                                                                           "以前選択した Windows モニター機器が切り替えを妨げないようにしました。切り替えに失敗した場合、配信出力の表示は元の出力先に戻ります。"
+
                                                                        ]
                                                },
                                                {
                                                    "locale":  "ko",
-                                                   "summary":  "ASIO 모니터링 중 재생하면서 OBS에서 VB-CABLE로 전환할 때 소리가 나지 않을 수 있던 문제를 수정했습니다.",
+                                                   "summary":  "YouTube 오디오, 가사 편집 및 업데이트 복구를 개선했습니다.",
                                                    "upgradeSummary":  "",
                                                    "highlights":  [
-                                                                      "이전에 선택한 Windows 모니터 장치가 전환을 막지 않도록 했습니다. 전환에 실패하면 방송 출력 목록에 기존 대상이 다시 표시됩니다.",
+                                                                      "재생, 다운로드 및 UVR 보컬 제거 시 만료된 공개 오디오 링크를 다시 가져옵니다. 인증 요청이나 요청 제한이 있으면 재시도를 중지합니다.",
+                                                                      "시간 지정이 끝나지 않은 가사를 임시 저장하거나 일반 텍스트로 적용할 수 있습니다. 일반 텍스트는 줄 강조와 OBS 표시를 지원하지 않습니다.",
+                                                                      "테마 9종의 기본 디자인을 유지했습니다. 밝은 배경에서 글자가 잘 보이지 않으면 테마 설정에서 배경 불투명도를 높여 보세요.",
+                                                                      "방송 출력 변경에 실패하면 이전 출력으로 돌아갑니다. 업데이트 중단 시 복구 안내를 개선했습니다.",
                                                                       "Singing Stream Savior Discord 커뮤니티에 참여해 사용법을 질문하거나 문제를 신고하고, 기능을 제안하거나 다른 사용자와 의견을 나눌 수 있습니다. 업데이트 소식도 받아 보세요. [Discord 커뮤니티 참여하기](https://discord.gg/3ST7NyCSrT)"
                                                                   ],
                                                    "emphasizedItems":  [
-                                                                           "ASIO 모니터링 중 재생하면서 OBS에서 VB-CABLE로 전환할 때 소리가 나지 않을 수 있던 문제를 수정했습니다.",
-                                                                           "이전에 선택한 Windows 모니터 장치가 전환을 막지 않도록 했습니다. 전환에 실패하면 방송 출력 목록에 기존 대상이 다시 표시됩니다."
+
                                                                        ]
                                                }
                                            ]
                      },
     "launcher":  {
-                     "version":  "1.3.0.2",
-                     "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.5/Singing-Stream-Savior-Launcher.exe",
-                     "sha256":  "e8d931e1a2bcec4334e34b0354667635d6f570215102a62903467516353885f5",
-                     "size":  2486272
+                     "version":  "1.3.0.3",
+                     "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.6/Singing-Stream-Savior-Launcher.exe",
+                     "sha256":  "b3ab1933c2daaa8895ddbf3e590652f87904b3420e7740ba642f6bb9f126bc69",
+                     "size":  2491904
                  },
     "files":  [
                   {
                       "component":  "application",
                       "path":  "Singing Stream Savior/Singing Stream Savior.exe",
-                      "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.5/Singing-Stream-Savior.exe",
-                      "sha256":  "49d03893fa2fb5c71dad6f703fecd57917012fd1197d08584278745aeb744052",
-                      "size":  63217152
+                      "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.6/Singing-Stream-Savior.exe",
+                      "sha256":  "671171c829933269acc327309d3218b094123c0bbb22472757e2d8c56b6fefe9",
+                      "size":  63385600
                   }
               ],
     "runtimePack":  {
-                        "version":  "1.0.0.23",
-                        "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.5/Singing-Stream-Savior-Runtime.s3spack",
-                        "sha256":  "6fe8c8386cd1cbf86f25c9e8ed7e37a4c98c27116de4c33af3ccfa1b49aae96b",
-                        "size":  114075459
+                        "version":  "1.0.0.24",
+                        "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.6/Singing-Stream-Savior-Runtime.s3spack",
+                        "sha256":  "7c87a439ab29d47b4f5b18e023a7d9cbafcf9ec0baec863db0b4594454d98a32",
+                        "size":  114083564
                     },
     "packagesV2":  [
                        {
                            "id":  "application-runtime",
-                           "version":  "1.0.0.23",
-                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.5/Singing-Stream-Savior-Application-Runtime.s3spack",
-                           "sha256":  "629bb20c64d16004f77b1c482866974bb31967b2c29bf9e97dc173d89b74f495",
-                           "size":  115262074,
+                           "version":  "1.0.0.24",
+                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.6/Singing-Stream-Savior-Application-Runtime.s3spack",
+                           "sha256":  "575c2d4ba18efeb1170bd67f80a3a9c01689f033dfd41c99200aeeded076d387",
+                           "size":  115270195,
                            "requiredForStartup":  false,
                            "capability":  "application-runtime",
                            "files":  [
@@ -469,13 +479,13 @@
                                          },
                                          {
                                              "path":  "Themes/builtin-celestial-astrolabe.s3stheme",
-                                             "size":  41526,
-                                             "sha256":  "d4d2c742959b4979a1371cf68091bf5133bd1071c31b6331b9955fbb0dc40be6"
+                                             "size":  41820,
+                                             "sha256":  "e1c275b14b42fbee75ef4b133a4b385ee299ebf3f8598f023d067d08a4397690"
                                          },
                                          {
                                              "path":  "Themes/builtin-christmas-carol-garland.s3stheme",
-                                             "size":  392724,
-                                             "sha256":  "ab7f3caf5e18d642963d04b2659414c52e103190064b6578eaddace923bfa144"
+                                             "size":  392936,
+                                             "sha256":  "db67b0dc489ea2b8ad34356c1dcd4a1fc73e4f22c8881d11ac9f8bba2e98450a"
                                          },
                                          {
                                              "path":  "Themes/builtin-christmas-snowglobe.s3stheme",
@@ -484,8 +494,8 @@
                                          },
                                          {
                                              "path":  "Themes/builtin-coral-reef-sanctuary.s3stheme",
-                                             "size":  40036,
-                                             "sha256":  "f6d409cecdc31beacef4617854cb879c4ee7650eeadfff6df1a35e1441c2288c"
+                                             "size":  40309,
+                                             "sha256":  "082b90dcace179ec160745b015ed947a8ea04d92667f592855d7ab80f1e166a3"
                                          },
                                          {
                                              "path":  "Themes/builtin-corner-duet.s3stheme",
@@ -494,18 +504,18 @@
                                          },
                                          {
                                              "path":  "Themes/builtin-cue-line.s3stheme",
-                                             "size":  29699,
-                                             "sha256":  "a0f3e3bdaca6c092084e5dea8c6e4652e74355ec705fcdee063942d67ac32a2c"
+                                             "size":  29978,
+                                             "sha256":  "76c41424c9088870fdcc626014faa2aed20bdd4a26f5912c2f4ca4defb23f6d1"
                                          },
                                          {
                                              "path":  "Themes/builtin-glasswing-conservatory.s3stheme",
-                                             "size":  47550,
-                                             "sha256":  "a7486771e68b6f58dddf04481bd3b8b53beb17b5df28b4dcc9a81b4f975430c2"
+                                             "size":  47841,
+                                             "sha256":  "f0410369b54f5760b4741675bedf56de52f51f03d7bdf50a4d77c41a95f616ca"
                                          },
                                          {
                                              "path":  "Themes/builtin-horizon-chronograph.s3stheme",
-                                             "size":  31181,
-                                             "sha256":  "0360020480606e7f8449593a9e271668d0a4fcdf36e4de70525faed9336c2d7d"
+                                             "size":  31284,
+                                             "sha256":  "d2de2f62ece0cc788bbd51a37a704a0152416e22efcb808e72520d00ce687efa"
                                          },
                                          {
                                              "path":  "Themes/builtin-margin-set.s3stheme",
@@ -524,8 +534,8 @@
                                          },
                                          {
                                              "path":  "Themes/builtin-oblique-stream.s3stheme",
-                                             "size":  15631,
-                                             "sha256":  "2c8a192f0041f8241b189fb9fd2ddb7cef73489476eec65302f9eca4d000108f"
+                                             "size":  15849,
+                                             "sha256":  "c5bff7d8a58c74b504c477fe389e324eeb60094c3dd147d9b30613bb551a329a"
                                          },
                                          {
                                              "path":  "Themes/builtin-pressed-garden.s3stheme",
@@ -574,8 +584,8 @@
                                          },
                                          {
                                              "path":  "Themes/builtin-simple-player.s3stheme",
-                                             "size":  29618,
-                                             "sha256":  "c7d599eea5a13415e6abafbd65e00baac2b76e02f5edfb0d61115e42c51bae6f"
+                                             "size":  29739,
+                                             "sha256":  "314d09ca06426f608b9c52bf3ea01e4fc62195b330a878e1a9a0da0f143db8de"
                                          },
                                          {
                                              "path":  "Themes/builtin-stage-caption.s3stheme",
@@ -594,8 +604,8 @@
                                          },
                                          {
                                              "path":  "Themes/builtin-white-orbit.s3stheme",
-                                             "size":  30628,
-                                             "sha256":  "1df03dade175425f3667217804597ccb5977c8e501e2bbf18da0ccca09ef31d2"
+                                             "size":  30622,
+                                             "sha256":  "2c5a436153ba3470206658b474de4bca4a1ca6153bbf6284becffc35db547f30"
                                          },
                                          {
                                              "path":  "Themes/Card.s3stheme",
@@ -630,12 +640,12 @@
                                          {
                                              "path":  "ObsConnector/installer/S3SObsConnectorInstaller.exe",
                                              "size":  406016,
-                                             "sha256":  "b9ea74aaedfc58fa1e0664f3c06619a7ff15e9f75609d96b1b9d6293ed940025"
+                                             "sha256":  "ea1fed51bb50c19f234208d4dae7e5ef9e68168f5b934c4fe853bce0eb514574"
                                          },
                                          {
                                              "path":  "ObsConnector/plugin/s3s-obs-audio/bin/64bit/s3s-obs-audio.dll",
                                              "size":  48128,
-                                             "sha256":  "2df4f52c2934f4353322e52646b423549fd3d77fce0ca1d74e9e706b41aa84f8"
+                                             "sha256":  "4c5e9c04f8a85b152acd91134aaad9c89a639028b205252abe603844a815430e"
                                          },
                                          {
                                              "path":  "ObsConnector/plugin/s3s-obs-audio/data/locale/en-US.ini",
@@ -665,7 +675,7 @@
                                          {
                                              "path":  "ObsConnector/plugin/s3s-obs-audio/manifest.sha256",
                                              "size":  631,
-                                             "sha256":  "a71b4112d70b1dc580bdf9d52461498fb27e121ecc95f972854cbdde52392fa0"
+                                             "sha256":  "17140ed0067d7be5997dd1f7aad8a7ee6773220200beab0352240bbf79fbb7e4"
                                          },
                                          {
                                              "path":  "Licenses/Apache-2.0.txt",
@@ -680,7 +690,7 @@
                                          {
                                              "path":  "Licenses/ASIO-Helper-Source.zip",
                                              "size":  68031,
-                                             "sha256":  "033a7ad5e9045528727a3c25a541aeaf37cc580decc99a70af5e198e26c7931e"
+                                             "sha256":  "33d09e0f82e92153f832ac1c6c549918d0828d56bc5acb5439e433171c803eb0"
                                          },
                                          {
                                              "path":  "Licenses/Bodoni-Moda-OFL-1.1.txt",
@@ -760,7 +770,7 @@
                                          {
                                              "path":  "Licenses/GPL-Corresponding-Source.json",
                                              "size":  2158,
-                                             "sha256":  "5319096b9e8bbd2461e1ebea7b864179c49428a378182dea31520ce8dc818a1f"
+                                             "sha256":  "6d5668fc7816903af574ffd5a64b81b6261261ef9fee3f4cf03e8927dc66d8ee"
                                          },
                                          {
                                              "path":  "Licenses/HP-DirectML-1.15.4-CODE-MIT.txt",
@@ -884,8 +894,8 @@
                                          },
                                          {
                                              "path":  "Licenses/OBS-Audio-Connector-Source.zip",
-                                             "size":  354528,
-                                             "sha256":  "f8f9f02e1f93447b12ab2369b25fe8da939d19bc3c5d55dfa516ac07abcee974"
+                                             "size":  354530,
+                                             "sha256":  "99b743d896df730b0b7b42cc32146b0df3c65ba41684a59fc53f26c778fc663c"
                                          },
                                          {
                                              "path":  "Licenses/ONNX-Runtime-MIT.txt",
@@ -1120,7 +1130,7 @@
                                          {
                                              "path":  "Licenses/YtDlp-Helper-Runtime-Inventory.json",
                                              "size":  105759,
-                                             "sha256":  "00b6800acecc3853f64753329fb11433629a204b239df2514d3431f1c78901e1"
+                                             "sha256":  "99eed8cafad26606bd6579fadda042dce71d04ca63e8013601b1f37df392199d"
                                          },
                                          {
                                              "path":  "Licenses/zlib-1.3.1-LICENSE.txt",
@@ -1129,36 +1139,36 @@
                                          },
                                          {
                                              "path":  "yt-dlp/ytdlp_helper.exe",
-                                             "size":  16577778,
-                                             "sha256":  "90fc9e72a94360bcfcfa3342698acef45e7d0a1c1214036f02d8db50bdda134e"
+                                             "size":  16583423,
+                                             "sha256":  "e459af24a7cff3d6bfe894de1c289f4321eaf806e55212dd13e61bff9834ff0a"
                                          },
                                          {
                                              "path":  "S3SAsioBridge.exe",
                                              "size":  99328,
-                                             "sha256":  "02dc4ca1db61cd4d371f86d7aa063a8738951ec8f8dfce712068385b1a987cdf"
+                                             "sha256":  "e52ff58d78de8bb41313a0c62d17f9bd1d6133a4aec3d32139a3bbf62ac676d7"
                                          },
                                          {
                                              "path":  "S3SAsioProbe.exe",
                                              "size":  48640,
-                                             "sha256":  "fe97fe765269362488c95711f21f31a2ffa3c14f1095c617ade9c2ab28806167"
+                                             "sha256":  "f639fa3aabf590cd47c549231d5744f391548c65003280d46187caf7d4b53489"
                                          },
                                          {
                                              "path":  "S3SAudioDeviceScanner.exe",
                                              "size":  866816,
-                                             "sha256":  "01a7437a141054608f9d63ab1838f325a7121c02dc2a2a2771a2d517a3dfab63"
+                                             "sha256":  "7e61b400f06480ee11fb666168029a840e097bf9020724af9d67445c66f31ce0"
                                          },
                                          {
                                              "path":  "Vst3ScannerHelper.exe",
                                              "size":  1973248,
-                                             "sha256":  "da39f0237daceff26f5190dc505445c4c6a0b4463d771a490ada9d10c9028ee5"
+                                             "sha256":  "b5db0697a073e90e1c3f50b6749d0c0411b179d74d2c7afb6ead85749bfe71ba"
                                          }
                                      ]
                        },
                        {
                            "id":  "uvr-mdx",
                            "version":  "1.2.0.1",
-                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.5/Singing-Stream-Savior-UVR-MDX-Runtime.s3spack",
-                           "sha256":  "b23390c0efc2a8fcd6a9c011a534903b424ebad5f54af0736153e55e120f247a",
+                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.6/Singing-Stream-Savior-UVR-MDX-Runtime.s3spack",
+                           "sha256":  "e6fd1f285f11a7de29adc20b5394d613d7a3b3991ab99a48e69893166281b9c0",
                            "size":  213746603,
                            "requiredForStartup":  false,
                            "capability":  "uvr-mdx",
@@ -2393,8 +2403,8 @@
                        {
                            "id":  "uvr-hp-models",
                            "version":  "1.2.0.1",
-                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.5/Singing-Stream-Savior-UVR-HP-Models.s3spack",
-                           "sha256":  "6984492f016656b12b2df14905290004bdcf73728dea920a7376466b70bda0d5",
+                           "url":  "https://github.com/NoonIsAwesome/Singing-Stream-Savior-Updates/releases/download/v2.2.2.6/Singing-Stream-Savior-UVR-HP-Models.s3spack",
+                           "sha256":  "69ab446c031484ffa5949dd684820f9a9390d08362cc743e694f2de35b99f192",
                            "size":  235235985,
                            "requiredForStartup":  false,
                            "capability":  "uvr-hp-models",
